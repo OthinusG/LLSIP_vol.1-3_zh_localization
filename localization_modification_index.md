@@ -19,6 +19,7 @@
 | 批次 ID | 日期 | 范围 | 变更摘要 | 验证证据 | 提交 | 状态 |
 | --- | --- | --- | --- | --- | --- | --- |
 | INIT-000 | 2026-12-09 | 全库初始化 | 语料清点（59,747 条；可译 41,315；唯一单元约 5,022）；建立数据契约、工具链、48 场景计划与试点 TSV；无译文变更 | `python3 scripts/validate_corpus.py --strict`：0 error；`source_sha256 = 040bb06d…4695` | 初始化提交 | 完成 |
+| P-01/V1-04 | 2026-12-09 | `PCSG00422 / script_adv_e00A_01` (`tsv/PCSG00422/script_adv_e00A_01.tsv`) | 102 个可译位置（58 对话 + 44 说话人），table/script_pac 成对一致 | `apply_tsv.py` 102 changed；`validate_corpus.py --strict`：0 error, 0 warning | 待提交 | 完成 |
 
 ## 决策记录
 

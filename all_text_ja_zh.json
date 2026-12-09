@@ -2569,7 +2569,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「こんなにファンのみんなが集まってる！」",
-      "zh": "",
+      "zh": "「聚集了这么多粉丝呢！」",
       "speaker_ja": "ことり",
       "voice": "1",
       "flag": "2"
@@ -2601,7 +2601,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「うう……ドキドキして倒れそう……",
-      "zh": "",
+      "zh": "「呜呜……紧张得快要晕倒了……",
       "speaker_ja": "花陽",
       "voice": "2",
       "flag": "0"
@@ -2617,7 +2617,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "誰か助け……」",
-      "zh": "",
+      "zh": "谁来救救我……」",
       "speaker_ja": "花陽",
       "voice": "2",
       "flag": "2"
@@ -2649,7 +2649,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「はいはい、倒れてる場合じゃないでしょ。",
-      "zh": "",
+      "zh": "「行了行了，现在可不是晕倒的时候吧。",
       "speaker_ja": "真姫",
       "voice": "3",
       "flag": "0"
@@ -2665,7 +2665,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "まったく」",
-      "zh": "",
+      "zh": "真是的」",
       "speaker_ja": "真姫",
       "voice": "3",
       "flag": "2"
@@ -2697,7 +2697,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「いろいろあったけど、",
-      "zh": "",
+      "zh": "「虽然发生了很多事，",
       "speaker_ja": "穂乃果",
       "voice": "4",
       "flag": "0"
@@ -2713,7 +2713,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "なんとかここまでこられたね」",
-      "zh": "",
+      "zh": "但总算走到这里了呢」",
       "speaker_ja": "穂乃果",
       "voice": "4",
       "flag": "2"
@@ -2745,7 +2745,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「なーに言ってるのよ、まだまだこれからよ」",
-      "zh": "",
+      "zh": "「你在说什么呀，好戏还在后头呢」",
       "speaker_ja": "にこ",
       "voice": "5",
       "flag": "2"
@@ -2761,7 +2761,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「ふふ。遠くから見に来てくれる人も",
-      "zh": "",
+      "zh": "「呵呵。好像还有从远方专门来看我们的人呢，",
       "speaker_ja": "絵里",
       "voice": "6",
       "flag": "0"
@@ -2777,7 +2777,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "いるみたいだし期待には応えないと」",
-      "zh": "",
+      "zh": "可不能辜负大家的期待」",
       "speaker_ja": "絵里",
       "voice": "6",
       "flag": "2"
@@ -2809,7 +2809,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「うんうん。凛もがんばるにゃ～」",
-      "zh": "",
+      "zh": "「嗯嗯。凛也要加油喵～」",
       "speaker_ja": "凛",
       "voice": "7",
       "flag": "2"
@@ -2841,7 +2841,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「がんばるのも大事やけど、",
-      "zh": "",
+      "zh": "「努力固然重要，",
       "speaker_ja": "希",
       "voice": "8",
       "flag": "0"
@@ -2857,7 +2857,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "ウチたちも楽しまないとね！」",
-      "zh": "",
+      "zh": "我们自己也要乐在其中才行呢！」",
       "speaker_ja": "希",
       "voice": "8",
       "flag": "2"
@@ -2889,7 +2889,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「ですね……",
-      "zh": "",
+      "zh": "「是啊……",
       "speaker_ja": "海未",
       "voice": "9",
       "flag": "0"
@@ -2905,7 +2905,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "私たちが楽しめなければファンのみんなを",
-      "zh": "",
+      "zh": "要是我们自己都无法享受其中，",
       "speaker_ja": "海未",
       "voice": "9",
       "flag": "0"
@@ -2921,7 +2921,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "楽しませられるはずがありません」",
-      "zh": "",
+      "zh": "又怎么能让粉丝们开心呢」",
       "speaker_ja": "海未",
       "voice": "9",
       "flag": "2"
@@ -2953,7 +2953,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「うん。じゃあ、いつものやつやろっか！」",
-      "zh": "",
+      "zh": "「嗯。那，我们来做那个老规矩吧！」",
       "speaker_ja": "穂乃果",
       "voice": "10",
       "flag": "1"
@@ -2985,7 +2985,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「今日、みんなを一番の笑顔にするわよ」",
-      "zh": "",
+      "zh": "「今天，要让大家露出最棒的笑容哦」",
       "speaker_ja": "にこ",
       "voice": "11",
       "flag": "2"
@@ -3017,7 +3017,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「１」",
-      "zh": "",
+      "zh": "「１」",
       "speaker_ja": "穂乃果",
       "voice": "12",
       "flag": "2"
@@ -3049,7 +3049,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「２」",
-      "zh": "",
+      "zh": "「２」",
       "speaker_ja": "ことり",
       "voice": "13",
       "flag": "2"
@@ -3081,7 +3081,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「３」",
-      "zh": "",
+      "zh": "「３」",
       "speaker_ja": "海未",
       "voice": "14",
       "flag": "2"
@@ -3113,7 +3113,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「４」",
-      "zh": "",
+      "zh": "「４」",
       "speaker_ja": "真姫",
       "voice": "15",
       "flag": "2"
@@ -3145,7 +3145,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「５」",
-      "zh": "",
+      "zh": "「５」",
       "speaker_ja": "凛",
       "voice": "16",
       "flag": "2"
@@ -3177,7 +3177,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「６」",
-      "zh": "",
+      "zh": "「６」",
       "speaker_ja": "花陽",
       "voice": "17",
       "flag": "2"
@@ -3209,7 +3209,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「７」",
-      "zh": "",
+      "zh": "「７」",
       "speaker_ja": "にこ",
       "voice": "18",
       "flag": "2"
@@ -3241,7 +3241,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「８」",
-      "zh": "",
+      "zh": "「８」",
       "speaker_ja": "希",
       "voice": "19",
       "flag": "2"
@@ -3273,7 +3273,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「９」",
-      "zh": "",
+      "zh": "「９」",
       "speaker_ja": "絵里",
       "voice": "20",
       "flag": "2"
@@ -3305,7 +3305,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「μ's！　ミュージック……」",
-      "zh": "",
+      "zh": "「μ's！　Music……」",
       "speaker_ja": "穂乃果",
       "voice": "21",
       "flag": "2"
@@ -3321,7 +3321,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「スタート！」",
-      "zh": "",
+      "zh": "「Start！」",
       "speaker_ja": "全員",
       "voice": "22",
       "flag": "1"
@@ -3337,7 +3337,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「こんなにファンのみんなが集まってる！」",
-      "zh": "",
+      "zh": "「聚集了这么多粉丝呢！」",
       "speaker_ja": "ことり",
       "voice": "1",
       "flag": "2"
@@ -3369,7 +3369,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「うう……ドキドキして倒れそう……",
-      "zh": "",
+      "zh": "「呜呜……紧张得快要晕倒了……",
       "speaker_ja": "花陽",
       "voice": "2",
       "flag": "0"
@@ -3385,7 +3385,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "誰か助け……」",
-      "zh": "",
+      "zh": "谁来救救我……」",
       "speaker_ja": "花陽",
       "voice": "2",
       "flag": "2"
@@ -3417,7 +3417,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「はいはい、倒れてる場合じゃないでしょ。",
-      "zh": "",
+      "zh": "「行了行了，现在可不是晕倒的时候吧。",
       "speaker_ja": "真姫",
       "voice": "3",
       "flag": "0"
@@ -3433,7 +3433,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "まったく」",
-      "zh": "",
+      "zh": "真是的」",
       "speaker_ja": "真姫",
       "voice": "3",
       "flag": "2"
@@ -3465,7 +3465,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「いろいろあったけど、",
-      "zh": "",
+      "zh": "「虽然发生了很多事，",
       "speaker_ja": "穂乃果",
       "voice": "4",
       "flag": "0"
@@ -3481,7 +3481,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "なんとかここまでこられたね」",
-      "zh": "",
+      "zh": "但总算走到这里了呢」",
       "speaker_ja": "穂乃果",
       "voice": "4",
       "flag": "2"
@@ -3513,7 +3513,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「なーに言ってるのよ、まだまだこれからよ」",
-      "zh": "",
+      "zh": "「你在说什么呀，好戏还在后头呢」",
       "speaker_ja": "にこ",
       "voice": "5",
       "flag": "2"
@@ -3529,7 +3529,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「ふふ。遠くから見に来てくれる人も",
-      "zh": "",
+      "zh": "「呵呵。好像还有从远方专门来看我们的人呢，",
       "speaker_ja": "絵里",
       "voice": "6",
       "flag": "0"
@@ -3545,7 +3545,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "いるみたいだし期待には応えないと」",
-      "zh": "",
+      "zh": "可不能辜负大家的期待」",
       "speaker_ja": "絵里",
       "voice": "6",
       "flag": "2"
@@ -3577,7 +3577,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「うんうん。凛もがんばるにゃ～」",
-      "zh": "",
+      "zh": "「嗯嗯。凛也要加油喵～」",
       "speaker_ja": "凛",
       "voice": "7",
       "flag": "2"
@@ -3609,7 +3609,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「がんばるのも大事やけど、",
-      "zh": "",
+      "zh": "「努力固然重要，",
       "speaker_ja": "希",
       "voice": "8",
       "flag": "0"
@@ -3625,7 +3625,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "ウチたちも楽しまないとね！」",
-      "zh": "",
+      "zh": "我们自己也要乐在其中才行呢！」",
       "speaker_ja": "希",
       "voice": "8",
       "flag": "2"
@@ -3657,7 +3657,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「ですね……",
-      "zh": "",
+      "zh": "「是啊……",
       "speaker_ja": "海未",
       "voice": "9",
       "flag": "0"
@@ -3673,7 +3673,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "私たちが楽しめなければファンのみんなを",
-      "zh": "",
+      "zh": "要是我们自己都无法享受其中，",
       "speaker_ja": "海未",
       "voice": "9",
       "flag": "0"
@@ -3689,7 +3689,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "楽しませられるはずがありません」",
-      "zh": "",
+      "zh": "又怎么能让粉丝们开心呢」",
       "speaker_ja": "海未",
       "voice": "9",
       "flag": "2"
@@ -3721,7 +3721,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「うん。じゃあ、いつものやつやろっか！」",
-      "zh": "",
+      "zh": "「嗯。那，我们来做那个老规矩吧！」",
       "speaker_ja": "穂乃果",
       "voice": "10",
       "flag": "1"
@@ -3753,7 +3753,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「今日、みんなを一番の笑顔にするわよ」",
-      "zh": "",
+      "zh": "「今天，要让大家露出最棒的笑容哦」",
       "speaker_ja": "にこ",
       "voice": "11",
       "flag": "2"
@@ -3785,7 +3785,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「１」",
-      "zh": "",
+      "zh": "「１」",
       "speaker_ja": "穂乃果",
       "voice": "12",
       "flag": "2"
@@ -3817,7 +3817,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「２」",
-      "zh": "",
+      "zh": "「２」",
       "speaker_ja": "ことり",
       "voice": "13",
       "flag": "2"
@@ -3849,7 +3849,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「３」",
-      "zh": "",
+      "zh": "「３」",
       "speaker_ja": "海未",
       "voice": "14",
       "flag": "2"
@@ -3881,7 +3881,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「４」",
-      "zh": "",
+      "zh": "「４」",
       "speaker_ja": "真姫",
       "voice": "15",
       "flag": "2"
@@ -3913,7 +3913,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「５」",
-      "zh": "",
+      "zh": "「５」",
       "speaker_ja": "凛",
       "voice": "16",
       "flag": "2"
@@ -3945,7 +3945,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「６」",
-      "zh": "",
+      "zh": "「６」",
       "speaker_ja": "花陽",
       "voice": "17",
       "flag": "2"
@@ -3977,7 +3977,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「７」",
-      "zh": "",
+      "zh": "「７」",
       "speaker_ja": "にこ",
       "voice": "18",
       "flag": "2"
@@ -4009,7 +4009,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「８」",
-      "zh": "",
+      "zh": "「８」",
       "speaker_ja": "希",
       "voice": "19",
       "flag": "2"
@@ -4041,7 +4041,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「９」",
-      "zh": "",
+      "zh": "「９」",
       "speaker_ja": "絵里",
       "voice": "20",
       "flag": "2"
@@ -4073,7 +4073,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「μ's！　ミュージック……」",
-      "zh": "",
+      "zh": "「μ's！　Music……」",
       "speaker_ja": "穂乃果",
       "voice": "21",
       "flag": "2"
@@ -4089,7 +4089,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "「スタート！」",
-      "zh": "",
+      "zh": "「Start！」",
       "speaker_ja": "全員",
       "voice": "22",
       "flag": "1"
@@ -491074,7 +491074,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "ことり",
-      "zh": ""
+      "zh": "小鸟"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/35/speaker",
@@ -491087,7 +491087,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "花陽",
-      "zh": ""
+      "zh": "花阳"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/51/speaker",
@@ -491100,7 +491100,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "真姫",
-      "zh": ""
+      "zh": "真姬"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/69/speaker",
@@ -491113,7 +491113,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "穂乃果",
-      "zh": ""
+      "zh": "穗乃果"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/85/speaker",
@@ -491126,7 +491126,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "にこ",
-      "zh": ""
+      "zh": "妮可"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/100/speaker",
@@ -491139,7 +491139,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "絵里",
-      "zh": ""
+      "zh": "绘里"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/115/speaker",
@@ -491152,7 +491152,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "凛",
-      "zh": ""
+      "zh": "凛"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/131/speaker",
@@ -491165,7 +491165,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "希",
-      "zh": ""
+      "zh": "希"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/144/speaker",
@@ -491178,7 +491178,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "海未",
-      "zh": ""
+      "zh": "海未"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/158/speaker",
@@ -491191,7 +491191,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "穂乃果",
-      "zh": ""
+      "zh": "穗乃果"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/213/speaker",
@@ -491204,7 +491204,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "にこ",
-      "zh": ""
+      "zh": "妮可"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/223/speaker",
@@ -491217,7 +491217,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "穂乃果",
-      "zh": ""
+      "zh": "穗乃果"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/234/speaker",
@@ -491230,7 +491230,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "ことり",
-      "zh": ""
+      "zh": "小鸟"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/245/speaker",
@@ -491243,7 +491243,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "海未",
-      "zh": ""
+      "zh": "海未"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/256/speaker",
@@ -491256,7 +491256,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "真姫",
-      "zh": ""
+      "zh": "真姬"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/267/speaker",
@@ -491269,7 +491269,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "凛",
-      "zh": ""
+      "zh": "凛"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/279/speaker",
@@ -491282,7 +491282,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "花陽",
-      "zh": ""
+      "zh": "花阳"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/291/speaker",
@@ -491295,7 +491295,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "にこ",
-      "zh": ""
+      "zh": "妮可"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/302/speaker",
@@ -491308,7 +491308,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "希",
-      "zh": ""
+      "zh": "希"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/312/speaker",
@@ -491321,7 +491321,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "絵里",
-      "zh": ""
+      "zh": "绘里"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/323/speaker",
@@ -491334,7 +491334,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "穂乃果",
-      "zh": ""
+      "zh": "穗乃果"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_script_pac.cpk#0001/333/speaker",
@@ -491347,7 +491347,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "全員",
-      "zh": ""
+      "zh": "全员"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/24/speaker",
@@ -491360,7 +491360,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "ことり",
-      "zh": ""
+      "zh": "小鸟"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/35/speaker",
@@ -491373,7 +491373,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "花陽",
-      "zh": ""
+      "zh": "花阳"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/51/speaker",
@@ -491386,7 +491386,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "真姫",
-      "zh": ""
+      "zh": "真姬"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/69/speaker",
@@ -491399,7 +491399,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "穂乃果",
-      "zh": ""
+      "zh": "穗乃果"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/85/speaker",
@@ -491412,7 +491412,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "にこ",
-      "zh": ""
+      "zh": "妮可"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/100/speaker",
@@ -491425,7 +491425,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "絵里",
-      "zh": ""
+      "zh": "绘里"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/115/speaker",
@@ -491438,7 +491438,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "凛",
-      "zh": ""
+      "zh": "凛"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/131/speaker",
@@ -491451,7 +491451,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "希",
-      "zh": ""
+      "zh": "希"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/144/speaker",
@@ -491464,7 +491464,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "海未",
-      "zh": ""
+      "zh": "海未"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/158/speaker",
@@ -491477,7 +491477,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "穂乃果",
-      "zh": ""
+      "zh": "穗乃果"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/213/speaker",
@@ -491490,7 +491490,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "にこ",
-      "zh": ""
+      "zh": "妮可"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/223/speaker",
@@ -491503,7 +491503,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "穂乃果",
-      "zh": ""
+      "zh": "穗乃果"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/234/speaker",
@@ -491516,7 +491516,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "ことり",
-      "zh": ""
+      "zh": "小鸟"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/245/speaker",
@@ -491529,7 +491529,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "海未",
-      "zh": ""
+      "zh": "海未"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/256/speaker",
@@ -491542,7 +491542,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "真姫",
-      "zh": ""
+      "zh": "真姬"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/267/speaker",
@@ -491555,7 +491555,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "凛",
-      "zh": ""
+      "zh": "凛"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/279/speaker",
@@ -491568,7 +491568,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "花陽",
-      "zh": ""
+      "zh": "花阳"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/291/speaker",
@@ -491581,7 +491581,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "にこ",
-      "zh": ""
+      "zh": "妮可"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/302/speaker",
@@ -491594,7 +491594,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "希",
-      "zh": ""
+      "zh": "希"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/312/speaker",
@@ -491607,7 +491607,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "絵里",
-      "zh": ""
+      "zh": "绘里"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/323/speaker",
@@ -491620,7 +491620,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "穂乃果",
-      "zh": ""
+      "zh": "穗乃果"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e00A_01_table.cpk#0001/333/speaker",
@@ -491633,7 +491633,7 @@
         "sha256": "a5d4dd7aa6aed52ff003af4a8f3c5d5635dfb7ce059749bbf40a6fbe4bd1c81a"
       },
       "ja": "全員",
-      "zh": ""
+      "zh": "全员"
     },
     {
       "id": "app/PCSG00422/media/afs/adv/script_adv_e01A_01_script_pac.cpk#0001/58/speaker",
