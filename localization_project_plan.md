@@ -93,19 +93,19 @@
 
 | ID | 范围 | 位置 | 唯一 | 复用/备注 | 状态 |
 | --- | --- | ---: | ---: | --- | :---: |
-| SYS-01 | eboot Vol.1 | 334 | 286 | 三卷共享 284，Vol.1 独有 2 | [ ] |
-| SYS-02 | eboot Vol.2 | 334 | 286 | 以 Vol.1 为主，差异 2 条单独处理 | [ ] |
-| SYS-03 | eboot Vol.3 | 334 | 286 | 以 Vol.1 为主，差异 2 条单独处理 | [ ] |
-| SYS-04 | media app Vol.1 | 408 | 285 | 三卷 app 唯一集合相同 | [ ] |
-| SYS-05 | media app Vol.2 | 408 | 285 | 从 Vol.1 精确传播 | [ ] |
-| SYS-06 | media app Vol.3 | 408 | 285 | 从 Vol.1 精确传播 | [ ] |
-| SYS-07 | media DLC Vol.1 | 125 | 69 | `addcont/PCSG00422/*` | [ ] |
-| SYS-08 | dlc_info Vol.1 | 14 | 14 | 7 个 DLC 标题+说明 | [ ] |
-| SYS-09 | trophy Vol.1 | 66 | 66 | 技术字段除外；英文曲名填同值 | [ ] |
-| SYS-10 | trophy Vol.2 | 66 | 66 | 跨卷共享文本复用，逐条校验 | [ ] |
-| SYS-11 | trophy Vol.3 | 66 | 66 | 跨卷共享文本复用，逐条校验 | [ ] |
-| SYS-12 | psf TITLE/STITLE | 13 | 13 | Vol.1 9 / Vol.2 2 / Vol.3 2 | [ ] |
-| SYS-13 | xml 可译条目 | 15 | 5 | 三卷相同，Vol.1 翻译后传播 | [ ] |
+| SYS-01 | eboot Vol.1 | 334 | 286 | 三卷共享 284，Vol.1 独有 2 | [x] |
+| SYS-02 | eboot Vol.2 | 334 | 286 | 以 Vol.1 为主，差异 2 条单独处理 | [x] |
+| SYS-03 | eboot Vol.3 | 334 | 286 | 以 Vol.1 为主，差异 2 条单独处理 | [x] |
+| SYS-04 | media app Vol.1 | 408 | 285 | 三卷 app 唯一集合相同 | [x] |
+| SYS-05 | media app Vol.2 | 408 | 285 | 从 Vol.1 精确传播 | [x] |
+| SYS-06 | media app Vol.3 | 408 | 285 | 从 Vol.1 精确传播 | [x] |
+| SYS-07 | media DLC Vol.1 | 125 | 69 | `addcont/PCSG00422/*` | [x] |
+| SYS-08 | dlc_info Vol.1 | 14 | 14 | 7 个 DLC 标题+说明 | [x] |
+| SYS-09 | trophy Vol.1 | 66 | 66 | 技术字段除外；英文曲名填同值 | [x] |
+| SYS-10 | trophy Vol.2 | 66 | 66 | 跨卷共享文本复用，逐条校验 | [x] |
+| SYS-11 | trophy Vol.3 | 66 | 66 | 跨卷共享文本复用，逐条校验 | [x] |
+| SYS-12 | psf TITLE/STITLE | 13 | 13 | Vol.1 9 / Vol.2 2 / Vol.3 2 | [x] |
+| SYS-13 | xml 可译条目 | 15 | 5 | 三卷相同，Vol.1 翻译后传播 | [x] |
 
 系统文本合计 2,591 个位置；完成条件同 Phase 2，另需占位符/换行/XML 标签校验通过。
 

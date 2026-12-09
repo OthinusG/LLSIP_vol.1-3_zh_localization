@@ -1,0 +1,13 @@
+id	kind	volume	scene	path	file	entry	row	offset	key	speaker_ja	voice	flag	ja	zh	in_scope
+app/PCSG00424/sce_sys/param.sfo/APP_VER	psf	PCSG00424		app/PCSG00424/sce_sys/param.sfo	param.sfo			568	APP_VER				01.04		0
+app/PCSG00424/sce_sys/param.sfo/CATEGORY	psf	PCSG00424		app/PCSG00424/sce_sys/param.sfo	param.sfo			588	CATEGORY				gp		0
+app/PCSG00424/sce_sys/param.sfo/CONTENT_ID	psf	PCSG00424		app/PCSG00424/sce_sys/param.sfo	param.sfo			592	CONTENT_ID				JP0117-PCSG00424_00-GAME000033330000		0
+app/PCSG00424/sce_sys/param.sfo/INSTALL_DIR_ADDCONT	psf	PCSG00424		app/PCSG00424/sce_sys/param.sfo	param.sfo			640	INSTALL_DIR_ADDCONT				PCSG00422		0
+app/PCSG00424/sce_sys/param.sfo/INSTALL_DIR_SAVEDATA	psf	PCSG00424		app/PCSG00424/sce_sys/param.sfo	param.sfo			652	INSTALL_DIR_SAVEDATA				PCSG00422		0
+app/PCSG00424/sce_sys/param.sfo/NP_COMMUNICATION_ID	psf	PCSG00424		app/PCSG00424/sce_sys/param.sfo	param.sfo			664	NP_COMMUNICATION_ID				NPWR06979_00		0
+app/PCSG00424/sce_sys/param.sfo/PSP2_DISP_VER	psf	PCSG00424		app/PCSG00424/sce_sys/param.sfo	param.sfo			684	PSP2_DISP_VER				03.150		0
+app/PCSG00424/sce_sys/param.sfo/PUBTOOLINFO	psf	PCSG00424		app/PCSG00424/sce_sys/param.sfo	param.sfo			696	PUBTOOLINFO				c_date=20150203,sdk_ver=03150000		0
+app/PCSG00424/sce_sys/param.sfo/STITLE	psf	PCSG00424		app/PCSG00424/sce_sys/param.sfo	param.sfo			1216	STITLE				ラブライブ！ SIP Vol.3 lily white	Love Live! SIP Vol.3 lily white	1
+app/PCSG00424/sce_sys/param.sfo/TITLE	psf	PCSG00424		app/PCSG00424/sce_sys/param.sfo	param.sfo			1268	TITLE				ラブライブ！ School idol paradise Vol.3 lily white	Love Live! School idol paradise Vol.3 lily white	1
+app/PCSG00424/sce_sys/param.sfo/TITLE_ID	psf	PCSG00424		app/PCSG00424/sce_sys/param.sfo	param.sfo			1396	TITLE_ID				PCSG00424		0
+app/PCSG00424/sce_sys/param.sfo/VERSION	psf	PCSG00424		app/PCSG00424/sce_sys/param.sfo	param.sfo			1408	VERSION				01.02		0

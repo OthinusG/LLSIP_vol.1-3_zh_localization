@@ -1,0 +1,723 @@
+id	kind	volume	scene	path	file	entry	row	offset	key	speaker_ja	voice	flag	ja	zh	in_scope
+decrypted/PCSG00423/eboot.bin#1719984	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1719984					＜再生中＞	＜播放中＞	1
+decrypted/PCSG00423/eboot.bin#1720000	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1720000					○:ボイス再生	○:播放语音	1
+decrypted/PCSG00423/eboot.bin#1720024	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1720024					＞＞＞SKIP	＞＞＞SKIP	1
+decrypted/PCSG00423/eboot.bin#1720040	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1720040					＞＞＞AUTO	＞＞＞AUTO	1
+decrypted/PCSG00423/eboot.bin#1721792	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1721792					穂乃果	穗乃果	1
+decrypted/PCSG00423/eboot.bin#1721804	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1721804					ことり	小鸟	1
+decrypted/PCSG00423/eboot.bin#1721816	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1721816					花陽	花阳	1
+decrypted/PCSG00423/eboot.bin#1721824	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1721824					絵里	绘里	1
+decrypted/PCSG00423/eboot.bin#1721832	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1721832					真姫	真姬	1
+decrypted/PCSG00423/eboot.bin#1721840	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1721840					にこ	妮可	1
+decrypted/PCSG00423/eboot.bin#1721848	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1721848					海未	海未	1
+decrypted/PCSG00423/eboot.bin#1721856	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1721856					希	希	1
+decrypted/PCSG00423/eboot.bin#1721860	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1721860					りん	凛	1
+decrypted/PCSG00423/eboot.bin#1721980	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1721980					冬制服	冬季制服	1
+decrypted/PCSG00423/eboot.bin#1721992	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1721992					僕今コス	仆今服装	1
+decrypted/PCSG00423/eboot.bin#1722008	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1722008					WRコス	WR服装	1
+decrypted/PCSG00423/eboot.bin#1722412	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1722412					「	「	1
+decrypted/PCSG00423/eboot.bin#1722416	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1722416					」	」	1
+decrypted/PCSG00423/eboot.bin#1722576	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1722576					ダウンロードコンテンツはありません。	没有可下载内容。	1
+decrypted/PCSG00423/eboot.bin#1724664	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1724664					リスタート	重新开始	1
+decrypted/PCSG00423/eboot.bin#1724680	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1724680					中断	中断	1
+decrypted/PCSG00423/eboot.bin#1724928	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1724928					リズム譜面	节奏谱面	1
+decrypted/PCSG00423/eboot.bin#1724944	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1724944					Ｓリズム譜面	Ｓ节奏谱面	1
+decrypted/PCSG00423/eboot.bin#1724964	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1724964					応援譜面	应援谱面	1
+decrypted/PCSG00423/eboot.bin#1724980	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1724980					Ｓ応援譜面	Ｓ应援谱面	1
+decrypted/PCSG00423/eboot.bin#1725424	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725424					ストーリー	剧情模式	1
+decrypted/PCSG00423/eboot.bin#1725440	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725440					フリーライブ	自由演出	1
+decrypted/PCSG00423/eboot.bin#1725460	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725460					ライブミッション	演出任务	1
+decrypted/PCSG00423/eboot.bin#1725488	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725488					部室	社团活动室	1
+decrypted/PCSG00423/eboot.bin#1725496	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725496					ダウンロードコンテンツ	下载内容	1
+decrypted/PCSG00423/eboot.bin#1725532	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725532					オプション	选项设置	1
+decrypted/PCSG00423/eboot.bin#1725596	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725596					？？？？？？	？？？？？？	1
+decrypted/PCSG00423/eboot.bin#1725676	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725676					"フリーライブ！
+今日もいっぱい歌っちゃおう！"	"自由演出！
+今天也尽情唱歌吧！"	1
+decrypted/PCSG00423/eboot.bin#1725744	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725744					"ライブミッション！
+ファイトだよ！"	"演出任务！
+加油哦！"	1
+decrypted/PCSG00423/eboot.bin#1725796	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725796					"部室だよっ
+一休みしよっかなぁ～。"	"这里是社团活动室哦
+稍微休息一下吧～。"	1
+decrypted/PCSG00423/eboot.bin#1725848	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725848					"ダウンロードコンテンツだよっ。
+何があるかな？"	"这里是下载内容哦。
+会有什么呢？"	1
+decrypted/PCSG00423/eboot.bin#1725916	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725916					"オプション！
+ちょっと変えてみよっかなぁ♪"	"选项设置！
+稍微调整一下看看吧♪"	1
+decrypted/PCSG00423/eboot.bin#1725980	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1725980					"あれ？
+まだ選べないね。"	"咦？
+还不能选呢。"	1
+decrypted/PCSG00423/eboot.bin#1726016	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726016					"ストーリー♪
+お話、気になるね。"	"剧情模式♪
+好在意故事发展呢。"	1
+decrypted/PCSG00423/eboot.bin#1726064	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726064					"フリーライブ♪
+たくさん歌っちゃう！"	"自由演出♪
+要唱好多好多歌！"	1
+decrypted/PCSG00423/eboot.bin#1726120	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726120					"ライブミッション♪
+今日もがんばっちゃおう！"	"演出任务♪
+今天也要加油哦！"	1
+decrypted/PCSG00423/eboot.bin#1726188	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726188					"部室♪
+少し休憩かな？"	"社团活动室♪
+稍微休息一下吗？"	1
+decrypted/PCSG00423/eboot.bin#1726220	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726220					"ダウンロードコンテンツ♪
+どれどれ～。"	"下载内容♪
+我看看～。"	1
+decrypted/PCSG00423/eboot.bin#1726276	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726276					"オプションです♪
+何か変えてみようかな。"	"这里是选项设置♪
+要调整什么好呢。"	1
+decrypted/PCSG00423/eboot.bin#1726336	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726336					"あれ？
+まだ選べないみたい。"	"咦？
+好像还不能选。"	1
+decrypted/PCSG00423/eboot.bin#1726380	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726380					"ストーリーです。
+お話楽しみです♪"	"这是剧情模式。
+好期待故事发展♪"	1
+decrypted/PCSG00423/eboot.bin#1726432	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726432					"フリーライブです。
+いっぱい歌っちゃいます！"	"这是自由演出。
+我要唱好多好多歌！"	1
+decrypted/PCSG00423/eboot.bin#1726500	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726500					"ライブミッションです。
+が、がんばりますっ！"	"这是演出任务。
+我、我会加油的！"	1
+decrypted/PCSG00423/eboot.bin#1726568	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726568					"部室です。
+休憩しましょう♪"	"这是社团活动室。
+休息一下吧♪"	1
+decrypted/PCSG00423/eboot.bin#1726612	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726612					"ダウンロードコンテンツです。
+ワクワクしますね♪"	"这是下载内容。
+好期待呀♪"	1
+decrypted/PCSG00423/eboot.bin#1726684	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726684					"オプションです♪
+少し変えてみよう･･････かな。"	"这是选项设置♪
+稍微调整一下……吧。"	1
+decrypted/PCSG00423/eboot.bin#1726764	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726764					"うーん、
+まだ選べないみたいです。"	"嗯——
+好像还不能选呢。"	1
+decrypted/PCSG00423/eboot.bin#1726816	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726816					"ストーリーね。
+どんなお話かしら♪"	"剧情模式呢。
+会是什么样的故事呢♪"	1
+decrypted/PCSG00423/eboot.bin#1726868	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726868					"フリーライブよ。
+気持ちよく歌えるかしら♪"	"自由演出哦。
+能唱得畅快淋漓吗♪"	1
+decrypted/PCSG00423/eboot.bin#1726932	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1726932					"ライブミッションよ。
+腕試しにはちょうどいいわね♪"	"演出任务哦。
+正好用来一试身手呢♪"	1
+decrypted/PCSG00423/eboot.bin#1727008	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727008					"部室よ♪
+少し休みましょう。"	"社团活动室哦♪
+稍微休息一下吧。"	1
+decrypted/PCSG00423/eboot.bin#1727052	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727052					"ダウンロードコンテンツよ。
+さて、何があるかしら？"	"下载内容哦。
+那么，会有什么呢？"	1
+decrypted/PCSG00423/eboot.bin#1727128	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727128					"オプションね。
+ちょっと調整してみようかしら♪"	"选项设置呢。
+稍微调整一下看看吧♪"	1
+decrypted/PCSG00423/eboot.bin#1727196	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727196					"あら？
+まだ選べないみたいね。"	"哎呀？
+好像还不能选呢。"	1
+decrypted/PCSG00423/eboot.bin#1727240	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727240					"ストーリーよ。
+ちょっと気になるわね。"	"剧情模式哦。
+稍微有点在意呢。"	1
+decrypted/PCSG00423/eboot.bin#1727296	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727296					"フリーライブね。
+まぁ……歌うけど。"	"自由演出呢。
+嘛……唱就是了。"	1
+decrypted/PCSG00423/eboot.bin#1727352	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727352					"ライブミッションよ。
+ちょっとがんばってみようかしら。"	"演出任务哦。
+稍微努力一下试试吧。"	1
+decrypted/PCSG00423/eboot.bin#1727432	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727432					"部室ね。
+少し休もう……かしら。"	"社团活动室呢。
+稍微休息……一下吧。"	1
+decrypted/PCSG00423/eboot.bin#1727480	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727480					"ダウンロードコンテンツね。
+ちょっと見てみようかしら。"	"下载内容呢。
+稍微看看吧。"	1
+decrypted/PCSG00423/eboot.bin#1727560	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727560					"オプションね。
+何か変えられるのかしら？"	"选项设置呢。
+有什么可以调整的吗？"	1
+decrypted/PCSG00423/eboot.bin#1727620	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727620					"ふーん、
+まだ選べないのね。"	"哼——
+还不能选呢。"	1
+decrypted/PCSG00423/eboot.bin#1727664	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727664					"ストーリーニコ♪
+もちろん私が大活躍ね！"	"剧情模式妮可♪
+当然是我大显身手啦！"	1
+decrypted/PCSG00423/eboot.bin#1727724	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727724					"フリーライブニコ。
+さぁ歌うわよ～！"	"自由演出妮可。
+来吧，要开唱了哦～！"	1
+decrypted/PCSG00423/eboot.bin#1727780	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727780					"ライブミッションニコ。
+準備はいつでもOKよ！"	"演出任务妮可。
+随时都准备OK哦！"	1
+decrypted/PCSG00423/eboot.bin#1727844	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727844					"部室ニコ♪
+少し休むわよ。"	"社团活动室妮可♪
+稍微休息一下哦。"	1
+decrypted/PCSG00423/eboot.bin#1727884	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727884					"ダウンロードコンテンツニコ♪
+中身が気になるわね。"	"下载内容妮可♪
+真在意里面有什么呢。"	1
+decrypted/PCSG00423/eboot.bin#1727960	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1727960					"オプションニコ♪
+とことん調整してあげるわ！"	"选项设置妮可♪
+让我彻底调整个够吧！"	1
+decrypted/PCSG00423/eboot.bin#1728028	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728028					"あれ？
+まだ選べないニコ。"	"咦？
+还不能选妮可。"	1
+decrypted/PCSG00423/eboot.bin#1728068	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728068					"ストーリーです。
+どんなお話か気になりますね。"	"这是剧情模式。
+真在意会是什么样的故事呢。"	1
+decrypted/PCSG00423/eboot.bin#1728136	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728136					"フリーライブです。
+一生懸命歌います！"	"这是自由演出。
+我会竭尽全力演唱的！"	1
+decrypted/PCSG00423/eboot.bin#1728192	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728192					"ライブミッションです。
+限界に挑戦します！"	"这是演出任务。
+我要挑战极限！"	1
+decrypted/PCSG00423/eboot.bin#1728256	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728256					"部室です。
+少し休憩しましょう。"	"这是社团活动室。
+稍微休息一下吧。"	1
+decrypted/PCSG00423/eboot.bin#1728304	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728304					"ダウンロードコンテンツです。
+中を覗いてみましょうか。"	"这是下载内容。
+让我们看看里面有什么吧。"	1
+decrypted/PCSG00423/eboot.bin#1728384	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728384					"オプションです♪
+少しかえてみましょうか。"	"这是选项设置♪
+稍微调整一下吧。"	1
+decrypted/PCSG00423/eboot.bin#1728448	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728448					"どうやら、
+まだ選べないみたいですね。"	"看来，
+似乎还不能选呢。"	1
+decrypted/PCSG00423/eboot.bin#1728504	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728504					"ストーリーやね。
+タロットで占ってみようか？"	"剧情模式呀。
+用塔罗牌占卜一下吧？"	1
+decrypted/PCSG00423/eboot.bin#1728572	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728572					"フリーライブやね。
+気持ちよく歌うよ～♪"	"自由演出呀。
+畅快地唱歌吧～♪"	1
+decrypted/PCSG00423/eboot.bin#1728632	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728632					"ライブミッションやね。
+マイペースでいくよ～♪"	"演出任务呀。
+按自己的节奏来吧～♪"	1
+decrypted/PCSG00423/eboot.bin#1728700	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728700					"部室やね。
+一休みしよっか♪"	"社团活动室呀。
+休息一下吧♪"	1
+decrypted/PCSG00423/eboot.bin#1728744	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728744					"ダウンロードコンテンツやね。
+何かいいものあるかな♪"	"下载内容呀。
+会有什么好东西呢♪"	1
+decrypted/PCSG00423/eboot.bin#1728824	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728824					"オプションやね♪
+ちょっと変えてみよっか♪"	"选项设置呀♪
+稍微调整一下吧♪"	1
+decrypted/PCSG00423/eboot.bin#1728888	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728888					"ん～？
+まだ選べないみたいやね。"	"嗯～？
+好像还不能选呀。"	1
+decrypted/PCSG00423/eboot.bin#1728936	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728936					"ストーリーにゃ♪
+お話気になるにゃー♪"	"剧情模式喵♪
+好在意故事发展喵～♪"	1
+decrypted/PCSG00423/eboot.bin#1728992	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1728992					"フリーライブにゃ。
+たくさん歌うにゃ～♪"	"自由演出喵。
+要唱好多歌喵～♪"	1
+decrypted/PCSG00423/eboot.bin#1729052	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1729052					"ライブミッションにゃ。
+がんばるにゃ～！"	"演出任务喵。
+加油喵～！"	1
+decrypted/PCSG00423/eboot.bin#1729112	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1729112					"部室だにゃ。
+ちょっと休憩にゃ～♪"	"这里是社团活动室喵。
+稍微休息一下喵～♪"	1
+decrypted/PCSG00423/eboot.bin#1729164	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1729164					"ダウンロードコンテンツにゃ。
+何があるかにゃ？"	"下载内容喵。
+会有什么呢喵？"	1
+decrypted/PCSG00423/eboot.bin#1729232	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1729232					"オプションにゃ。
+何か変えてみるにゃ～♪"	"选项设置喵。
+稍微调整一下看看喵～♪"	1
+decrypted/PCSG00423/eboot.bin#1729292	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1729292					"あれれ？
+まだ選べないみたいにゃ。"	"咦咦？
+好像还不能选喵。"	1
+decrypted/PCSG00423/eboot.bin#1729668	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1729668					スクールルートクリア	学院路线通关	1
+decrypted/PCSG00423/eboot.bin#1729700	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1729700					トロピカルルートクリア	热带路线通关	1
+decrypted/PCSG00423/eboot.bin#1729736	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1729736					パラダイスルートクリア	天堂路线通关	1
+decrypted/PCSG00423/eboot.bin#1729812	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1729812					クリア済みルート	已通关路线	1
+decrypted/PCSG00423/eboot.bin#1729840	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1729840					つづきから	继续游戏	1
+decrypted/PCSG00423/eboot.bin#1729856	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1729856					はじめから	从头开始	1
+decrypted/PCSG00423/eboot.bin#1731072	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731072					"私達と一緒に３日間の
+ライブを成功させよう！
+みんなで叶える物語♪"	"和我们一起让3天的
+演唱会取得成功吧！
+大家一起实现的故事♪"	1
+decrypted/PCSG00423/eboot.bin#1731168	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731168					"楽曲やコスチュームを組み合わせて
+自由にライブができちゃうよ♪"	"自由组合曲目和服装
+尽情举办演出吧♪"	1
+decrypted/PCSG00423/eboot.bin#1731260	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731260					"色んな条件で
+ライブをするんだよ♪
+目指せオールクリア！"	"在各种条件下
+进行演出哦♪
+目标是全部通关！"	1
+decrypted/PCSG00423/eboot.bin#1731344	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731344					"アイドル研究部の部室だよ！
+私たちの情報や
+プレイ記録なんかが見れるんだ♪"	"偶像研究部的活动室哦！
+可以查看我们的信息
+和游玩记录等等♪"	1
+decrypted/PCSG00423/eboot.bin#1731452	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731452					"ダウンロードコンテンツを
+確認できちゃうよ♪"	"可以查看
+下载内容哦♪"	1
+decrypted/PCSG00423/eboot.bin#1731520	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731520					"ゲームに関する
+設定をするところだよ♪"	"这里是进行游戏相关
+设置的地方哦♪"	1
+decrypted/PCSG00423/eboot.bin#1731628	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731628					フリーモード	自由模式	1
+decrypted/PCSG00423/eboot.bin#1731648	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731648					ライブミッション	演出任务	1
+decrypted/PCSG00423/eboot.bin#1731676	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731676					衣装ビューワー(仮)	服装鉴赏(暂)	1
+decrypted/PCSG00423/eboot.bin#1731704	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731704					ＤＬＣ	ＤＬＣ	1
+decrypted/PCSG00423/eboot.bin#1731716	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731716					オプション	选项设置	1
+decrypted/PCSG00423/eboot.bin#1731756	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731756					選択	选择	1
+decrypted/PCSG00423/eboot.bin#1731764	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731764					戻る	返回	1
+decrypted/PCSG00423/eboot.bin#1731772	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731772					決定	确定	1
+decrypted/PCSG00423/eboot.bin#1731780	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731780					ヒント	提示	1
+decrypted/PCSG00423/eboot.bin#1731792	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731792					ライブへ	前往演出	1
+decrypted/PCSG00423/eboot.bin#1731808	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731808					カスタム	自定义	1
+decrypted/PCSG00423/eboot.bin#1731824	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731824					ＯＫ	ＯＫ	1
+decrypted/PCSG00423/eboot.bin#1731832	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1731832					メニュー	菜单	1
+decrypted/PCSG00423/eboot.bin#1732152	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732152					オプション	选项设置	1
+decrypted/PCSG00423/eboot.bin#1732168	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732168					タイトルへ戻る	返回标题画面	1
+decrypted/PCSG00423/eboot.bin#1732224	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732224					活動日誌へ戻る	返回活动日志	1
+decrypted/PCSG00423/eboot.bin#1732260	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732260					"タイトルへ戻ります。
+よろしいですか？"	"即将返回标题画面。
+确定吗？"	1
+decrypted/PCSG00423/eboot.bin#1732316	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732316					"活動日誌へ戻ります。
+よろしいですか？"	"即将返回活动日志。
+确定吗？"	1
+decrypted/PCSG00423/eboot.bin#1732456	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732456					メッセージウェイト	信息显示速度	1
+decrypted/PCSG00423/eboot.bin#1732484	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732484					音声の再生終了を待つ	等待语音播放结束	1
+decrypted/PCSG00423/eboot.bin#1732516	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732516					未読文章のスキップ	跳过未读文本	1
+decrypted/PCSG00423/eboot.bin#1732544	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732544					メッセージの表示速度を変更できます。	可更改信息显示速度。	1
+decrypted/PCSG00423/eboot.bin#1732600	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732600					AUTOモード時のメッセージ表示時間を変更できます。	可更改AUTO模式下的信息显示时间。	1
+decrypted/PCSG00423/eboot.bin#1732672	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732672					AUTOモード時に音声の再生を待つか設定できます。	可设置AUTO模式下是否等待语音播放。	1
+decrypted/PCSG00423/eboot.bin#1732740	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732740					SKIPモード時に未読文章をスキップするかを設定できます。	可设置SKIP模式下是否跳过未读文本。	1
+decrypted/PCSG00423/eboot.bin#1732908	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732908					AUTOモード時のメッセージ表示時間を変更できます。	可更改AUTO模式下的信息显示时间。	1
+decrypted/PCSG00423/eboot.bin#1732980	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1732980					AUTOモード時に音声の再生を待つか設定できます。	可设置AUTO模式下是否等待语音播放。	1
+decrypted/PCSG00423/eboot.bin#1733048	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733048					SKIPモード時に未読文章をスキップするかを設定できます。	可设置SKIP模式下是否跳过未读文本。	1
+decrypted/PCSG00423/eboot.bin#1733172	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733172					メッセージウェイト	信息显示速度	1
+decrypted/PCSG00423/eboot.bin#1733200	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733200					音声の再生終了を待つ	等待语音播放结束	1
+decrypted/PCSG00423/eboot.bin#1733232	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733232					未読文章のスキップ	跳过未读文本	1
+decrypted/PCSG00423/eboot.bin#1733260	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733260					オプション	选项设置	1
+decrypted/PCSG00423/eboot.bin#1733288	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733288					楽曲のボリュームを変更できます。	可更改曲目音量。	1
+decrypted/PCSG00423/eboot.bin#1733340	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733340					BGMのボリュームを変更できます。	可更改BGM音量。	1
+decrypted/PCSG00423/eboot.bin#1733388	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733388					効果音のボリュームを変更できます。	可更改音效音量。	1
+decrypted/PCSG00423/eboot.bin#1733440	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733440					音声のボリュームを変更できます。	可更改语音音量。	1
+decrypted/PCSG00423/eboot.bin#1733516	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733516					ＢＧＭ	ＢＧＭ	1
+decrypted/PCSG00423/eboot.bin#1733528	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733528					ＳＥ	ＳＥ	1
+decrypted/PCSG00423/eboot.bin#1733536	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733536					音声	语音	1
+decrypted/PCSG00423/eboot.bin#1733544	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733544					オプション	选项设置	1
+decrypted/PCSG00423/eboot.bin#1733636	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733636					BGMの音量を変更できます。	可更改BGM音量。	1
+decrypted/PCSG00423/eboot.bin#1733676	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733676					効果音の音量を変更できます。	可更改音效音量。	1
+decrypted/PCSG00423/eboot.bin#1733720	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733720					ボイスの音量を変更できます。	可更改语音音量。	1
+decrypted/PCSG00423/eboot.bin#1733816	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733816					オプション	选项设置	1
+decrypted/PCSG00423/eboot.bin#1733832	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733832					セーブ	保存	1
+decrypted/PCSG00423/eboot.bin#1733844	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1733844					戻る	返回	1
+decrypted/PCSG00423/eboot.bin#1735684	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1735684					リトライ	重试	1
+decrypted/PCSG00423/eboot.bin#1735700	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1735700					次へ	下一步	1
+decrypted/PCSG00423/eboot.bin#1735816	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1735816					これまでのお話をセーブしますか？	要保存至今为止的剧情进度吗？	1
+decrypted/PCSG00423/eboot.bin#1735868	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1735868					セーブを終了しますか？	要结束保存吗？	1
+decrypted/PCSG00423/eboot.bin#1736448	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1736448					ん～	嗯～	1
+decrypted/PCSG00423/eboot.bin#1736704	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1736704					どうしようかな～？	怎么办才好呢～？	1
+decrypted/PCSG00423/eboot.bin#1736960	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1736960					ん～	嗯～	1
+decrypted/PCSG00423/eboot.bin#1737216	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1737216					ん～	嗯～	1
+decrypted/PCSG00423/eboot.bin#1737472	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1737472					どうしようかな～？	怎么办才好呢～？	1
+decrypted/PCSG00423/eboot.bin#1737728	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1737728					ん～	嗯～	1
+decrypted/PCSG00423/eboot.bin#1737984	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1737984					"1曲目は
+START:DASH!!
+がいいと思う。"	"第1首歌
+START:DASH!!
+我觉得不错。"	1
+decrypted/PCSG00423/eboot.bin#1738240	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1738240					"1曲目は
+パステルフリル
+がいいと思う。"	"第1套服装
+粉彩荷叶边
+我觉得不错。"	1
+decrypted/PCSG00423/eboot.bin#1738496	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1738496					"1曲目は
+スターラビリンス
+がいいと思う。"	"第1个舞台
+星光迷宫
+我觉得不错。"	1
+decrypted/PCSG00423/eboot.bin#1738752	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1738752					"2曲目は
+No brand girls
+がいいと思うな。"	"第2首歌
+No brand girls
+我觉得不错呢。"	1
+decrypted/PCSG00423/eboot.bin#1739008	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1739008					"2曲目は
+セパレートフリル
+がいいと思うな。"	"第2套服装
+分体荷叶边
+我觉得不错呢。"	1
+decrypted/PCSG00423/eboot.bin#1739264	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1739264					"2曲目は
+ふわふわスカイ
+がいいと思うな。"	"第2个舞台
+轻飘飘天空
+我觉得不错呢。"	1
+decrypted/PCSG00423/eboot.bin#1739524	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1739524					曲	曲目	1
+decrypted/PCSG00423/eboot.bin#1739528	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1739528					・	・	1
+decrypted/PCSG00423/eboot.bin#1739532	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1739532					衣装	服装	1
+decrypted/PCSG00423/eboot.bin#1739540	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1739540					ステージ	舞台	1
+decrypted/PCSG00423/eboot.bin#1739556	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1739556					が決まってないよ！	还没决定好哦！	1
+decrypted/PCSG00423/eboot.bin#1739812	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1739812					穂乃果	穗乃果	1
+decrypted/PCSG00423/eboot.bin#1739824	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1739824					ことり	小鸟	1
+decrypted/PCSG00423/eboot.bin#1739856	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1739856					"の意見を採用します。
+よろしいですか？"	"的意见将被采纳。
+确定吗？"	1
+decrypted/PCSG00423/eboot.bin#1740120	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1740120					ギミック	舞台机关	1
+decrypted/PCSG00423/eboot.bin#1740144	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1740144					の意見を採用しますか？	的意见要采纳吗？	1
+decrypted/PCSG00423/eboot.bin#1740284	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1740284					いいえ	否	1
+decrypted/PCSG00423/eboot.bin#1740296	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1740296					曲	曲目	1
+decrypted/PCSG00423/eboot.bin#1740300	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1740300					衣装	服装	1
+decrypted/PCSG00423/eboot.bin#1740308	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1740308					ステージ	舞台	1
+decrypted/PCSG00423/eboot.bin#1740324	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1740324					はい	是	1
+decrypted/PCSG00423/eboot.bin#1740332	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1740332					いいえ	否	1
+decrypted/PCSG00423/eboot.bin#1740648	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1740648					スノウ	雪花	1
+decrypted/PCSG00423/eboot.bin#1740712	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1740712					スノウ	雪花	1
+decrypted/PCSG00423/eboot.bin#1740776	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1740776					スノウ	雪花	1
+decrypted/PCSG00423/eboot.bin#1740840	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1740840					スノウ	雪花	1
+decrypted/PCSG00423/eboot.bin#1741196	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1741196					編集	编辑	1
+decrypted/PCSG00423/eboot.bin#1741204	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1741204					初期化	初始化	1
+decrypted/PCSG00423/eboot.bin#1741216	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1741216					戻る	返回	1
+decrypted/PCSG00423/eboot.bin#1741604	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1741604					ステージ合計:	舞台合计:	1
+decrypted/PCSG00423/eboot.bin#1741656	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1741656					ステージ合計:	舞台合计:	1
+decrypted/PCSG00423/eboot.bin#1741676	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1741676					ステージ合計:	舞台合计:	1
+decrypted/PCSG00423/eboot.bin#1741696	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1741696					編集	编辑	1
+decrypted/PCSG00423/eboot.bin#1741704	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1741704					初期化	初始化	1
+decrypted/PCSG00423/eboot.bin#1741716	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1741716					戻る	返回	1
+decrypted/PCSG00423/eboot.bin#1741876	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1741876					「%s」	「%s」	1
+decrypted/PCSG00423/eboot.bin#1742564	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1742564					"チュートリアルを終了します。
+よろしいですか？"	"即将结束教程。
+确定吗？"	1
+decrypted/PCSG00423/eboot.bin#1743056	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1743056					ラブライブ！ SIP Vol.2 BiBi	Love Live! SIP Vol.2 BiBi	1
+decrypted/PCSG00423/eboot.bin#1743092	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1743092					ラブライブ！ School idol paradise Vol.2 BiBiのスクリーンショットです	Love Live! School idol paradise Vol.2 BiBi的截图	1
+decrypted/PCSG00423/eboot.bin#1744656	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1744656					ストーリー１日目	剧情第1天	1
+decrypted/PCSG00423/eboot.bin#1744684	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1744684					ストーリー２日目	剧情第2天	1
+decrypted/PCSG00423/eboot.bin#1744712	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1744712					ストーリー３日目	剧情第3天	1
+decrypted/PCSG00423/eboot.bin#1744740	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1744740					"音ノ木坂学院１日目
+ステージ１開始前
+"	"音乃木坂学院第1天
+第1场演出开始前
+"	1
+decrypted/PCSG00423/eboot.bin#1744796	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1744796					"音ノ木坂学院１日目
+ステージ２開始前
+"	"音乃木坂学院第1天
+第2场演出开始前
+"	1
+decrypted/PCSG00423/eboot.bin#1744852	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1744852					"音ノ木坂学院１日目
+ステージ３開始前
+"	"音乃木坂学院第1天
+第3场演出开始前
+"	1
+decrypted/PCSG00423/eboot.bin#1744908	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1744908					"音ノ木坂学院１日目
+サブシナリオ選択前
+"	"音乃木坂学院第1天
+支线剧情选择前
+"	1
+decrypted/PCSG00423/eboot.bin#1744968	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1744968					"音ノ木坂学院１日目
+終了
+"	"音乃木坂学院第1天
+结束
+"	1
+decrypted/PCSG00423/eboot.bin#1745004	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745004					"音ノ木坂学院２日目
+ステージ１、ステージ２開始前
+"	"音乃木坂学院第2天
+第1、第2场演出开始前
+"	1
+decrypted/PCSG00423/eboot.bin#1745076	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745076					"音ノ木坂学院２日目
+サブシナリオ選択前
+"	"音乃木坂学院第2天
+支线剧情选择前
+"	1
+decrypted/PCSG00423/eboot.bin#1745136	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745136					"音ノ木坂学院２日目
+終了
+"	"音乃木坂学院第2天
+结束
+"	1
+decrypted/PCSG00423/eboot.bin#1745172	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745172					"AKIHABARA SUMMER FESTA
+ステージ１開始前
+"	"AKIHABARA SUMMER FESTA
+第1场演出开始前
+"	1
+decrypted/PCSG00423/eboot.bin#1745224	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745224					"AKIHABARA SUMMER FESTA
+ステージ２開始前
+"	"AKIHABARA SUMMER FESTA
+第2场演出开始前
+"	1
+decrypted/PCSG00423/eboot.bin#1745276	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745276					"AKIHABARA SUMMER FESTA
+ステージ３開始前
+"	"AKIHABARA SUMMER FESTA
+第3场演出开始前
+"	1
+decrypted/PCSG00423/eboot.bin#1745328	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745328					"AKIHABARA SUMMER FESTA
+サブシナリオ選択前
+"	"AKIHABARA SUMMER FESTA
+支线剧情选择前
+"	1
+decrypted/PCSG00423/eboot.bin#1745380	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745380					"AKIHABARA SUMMER FESTA
+終了
+"	"AKIHABARA SUMMER FESTA
+结束
+"	1
+decrypted/PCSG00423/eboot.bin#1745412	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745412					"南の島
+ステージ１開始前
+"	"南国岛屿
+第1场演出开始前
+"	1
+decrypted/PCSG00423/eboot.bin#1745448	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745448					"南の島
+ステージ２、ステージ3開始前
+"	"南国岛屿
+第2、第3场演出开始前
+"	1
+decrypted/PCSG00423/eboot.bin#1745500	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745500					ストーリーデータ	剧情存档	1
+decrypted/PCSG00423/eboot.bin#1745664	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745664					プレイ時間:	游玩时间:	1
+decrypted/PCSG00423/eboot.bin#1745684	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745684					ラブライブ！ School idol paradise	Love Live! School idol paradise	1
+decrypted/PCSG00423/eboot.bin#1745724	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745724					システムデータ	系统存档	1
+decrypted/PCSG00423/eboot.bin#1745748	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745748					ラブライブ！ School idol paradiseのシステムデータです。	Love Live! School idol paradise的系统存档。	1
+decrypted/PCSG00423/eboot.bin#1745848	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745848					システムデータ保存中	正在保存系统存档	1
+decrypted/PCSG00423/eboot.bin#1745880	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1745880					システムデータ読込中	正在读取系统存档	1
+decrypted/PCSG00423/eboot.bin#1746000	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1746000					パッケージリンク：	联动特典：	1
+decrypted/PCSG00423/eboot.bin#1746028	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1746028					"破損したデータを削除して
+新たにデータを作成します。"	"将删除损坏的存档
+并重新创建新存档。"	1
+decrypted/PCSG00423/eboot.bin#1746108	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1746108					"システムデータが存在しません。
+新規にシステムデータを作成します。"	"系统存档不存在。
+将新建系统存档。"	1
+decrypted/PCSG00423/eboot.bin#1746212	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1746212					『？？？？？』	『？？？？？』	1
+decrypted/PCSG00423/eboot.bin#1746448	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1746448					高坂 穂乃果	高坂 穗乃果	1
+decrypted/PCSG00423/eboot.bin#1746704	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1746704					南 ことり	南 小鸟	1
+decrypted/PCSG00423/eboot.bin#1746960	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1746960					小泉 花陽	小泉 花阳	1
+decrypted/PCSG00423/eboot.bin#1747216	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1747216					絢瀬 絵里	绚濑 绘里	1
+decrypted/PCSG00423/eboot.bin#1747472	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1747472					西木野 真姫	西木野 真姬	1
+decrypted/PCSG00423/eboot.bin#1747728	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1747728					矢澤 にこ	矢泽 妮可	1
+decrypted/PCSG00423/eboot.bin#1747984	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1747984					園田 海未	园田 海未	1
+decrypted/PCSG00423/eboot.bin#1748240	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1748240					東條 希	东条 希	1
+decrypted/PCSG00423/eboot.bin#1748496	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1748496					星空 凛	星空 凛	1
+decrypted/PCSG00423/eboot.bin#1748752	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1748752					ダンス:NBG	舞蹈:NBG	1
+decrypted/PCSG00423/eboot.bin#1749008	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1749008					ダンス:STD	舞蹈:STD	1
+decrypted/PCSG00423/eboot.bin#1749264	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1749264					ダンス:僕今	舞蹈:仆今	1
+decrypted/PCSG00423/eboot.bin#1749520	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1749520					ダンス:WR	舞蹈:WR	1
+decrypted/PCSG00423/eboot.bin#1749776	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1749776					ダンス:MS	舞蹈:MS	1
+decrypted/PCSG00423/eboot.bin#1750032	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1750032					ダンス:SS	舞蹈:SS	1
+decrypted/PCSG00423/eboot.bin#1750288	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1750288					ダンス:3人	舞蹈:3人	1
+decrypted/PCSG00423/eboot.bin#1750544	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1750544					ダンス:ソロ	舞蹈:单人	1
+decrypted/PCSG00423/eboot.bin#1750800	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1750800					ダンス:NBG（アレンジ）	舞蹈:NBG（编曲版）	1
+decrypted/PCSG00423/eboot.bin#1751056	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1751056					ダンス:STD（アレンジ）	舞蹈:STD（编曲版）	1
+decrypted/PCSG00423/eboot.bin#1751312	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1751312					ダンス:僕今（アレンジ）	舞蹈:仆今（编曲版）	1
+decrypted/PCSG00423/eboot.bin#1751568	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1751568					ダンス:WR（アレンジ）	舞蹈:WR（编曲版）	1
+decrypted/PCSG00423/eboot.bin#1751824	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1751824					ダンス:MS（アレンジ）	舞蹈:MS（编曲版）	1
+decrypted/PCSG00423/eboot.bin#1752080	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1752080					ダンス:3人（アレンジ）	舞蹈:3人（编曲版）	1
+decrypted/PCSG00423/eboot.bin#1752336	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1752336					フィーチャー：ソロ１	特写：单人１	1
+decrypted/PCSG00423/eboot.bin#1752592	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1752592					フィーチャー：ソロ２	特写：单人２	1
+decrypted/PCSG00423/eboot.bin#1752848	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1752848					フィーチャー：ソロ３	特写：单人３	1
+decrypted/PCSG00423/eboot.bin#1753104	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1753104					フィーチャー：アピール-ソロ１	特写：魅力展示-单人１	1
+decrypted/PCSG00423/eboot.bin#1753360	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1753360					フィーチャー：アピール-ソロ２	特写：魅力展示-单人２	1
+decrypted/PCSG00423/eboot.bin#1753616	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1753616					フィーチャー：ユニット１	特写：组合１	1
+decrypted/PCSG00423/eboot.bin#1753872	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1753872					フィーチャー：ユニット２	特写：组合２	1
+decrypted/PCSG00423/eboot.bin#1754128	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1754128					フィーチャー：アピール-ユニット１	特写：魅力展示-组合１	1
+decrypted/PCSG00423/eboot.bin#1754384	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1754384					フィーチャー：アピール-ユニット２	特写：魅力展示-组合２	1
+decrypted/PCSG00423/eboot.bin#1754640	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1754640					リザルト：ソロ１	结算：单人１	1
+decrypted/PCSG00423/eboot.bin#1754896	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1754896					リザルト：ソロ２	结算：单人２	1
+decrypted/PCSG00423/eboot.bin#1755152	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1755152					リザルト：ソロ３	结算：单人３	1
+decrypted/PCSG00423/eboot.bin#1755408	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1755408					リザルト：ユニット１	结算：组合１	1
+decrypted/PCSG00423/eboot.bin#1755664	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1755664					リザルト：ユニット２	结算：组合２	1
+decrypted/PCSG00423/eboot.bin#1755920	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1755920					ADV:待機１	ADV:待机１	1
+decrypted/PCSG00423/eboot.bin#1756176	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1756176					ADV:待機２	ADV:待机２	1
+decrypted/PCSG00423/eboot.bin#1756432	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1756432					ADV:喜び	ADV:喜悦	1
+decrypted/PCSG00423/eboot.bin#1756688	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1756688					ADV:悲しみ	ADV:悲伤	1
+decrypted/PCSG00423/eboot.bin#1756944	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1756944					ADV:驚き	ADV:惊讶	1
+decrypted/PCSG00423/eboot.bin#1757200	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1757200					ADV:怒り	ADV:愤怒	1
+decrypted/PCSG00423/eboot.bin#1757456	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1757456					ADV:特殊１	ADV:特殊１	1
+decrypted/PCSG00423/eboot.bin#1757712	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1757712					ADV:特殊２	ADV:特殊２	1
+decrypted/PCSG00423/eboot.bin#1757968	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1757968					ADV:特殊３	ADV:特殊３	1
+decrypted/PCSG00423/eboot.bin#1758224	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1758224					ADV:特殊４	ADV:特殊４	1
+decrypted/PCSG00423/eboot.bin#1758480	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1758480					ADV:シーンOUT	ADV:场景OUT	1
+decrypted/PCSG00423/eboot.bin#1758736	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1758736					ADV:シーンIN	ADV:场景IN	1
+decrypted/PCSG00423/eboot.bin#1759073	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1759073					"高校生で後輩ができるって
+中学生の時とは
+何かちがうのかにゃ？"	"高中生有了后辈
+和初中时相比
+会有什么不一样吗喵？"	1
+decrypted/PCSG00423/eboot.bin#1759669	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1759669					"このままだと、
+期末の後も補習と追試に
+なっちゃうよーー！"	"再这样下去，
+期末之后就要留下来
+补习和补考了呀——！"	1
+decrypted/PCSG00423/eboot.bin#1759797	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1759797					"音ノ木坂学院でのライブで
+『ＧＯＯＤ』を１つ以上獲った"	"在音乃木坂学院的演出中
+获得1个以上『ＧＯＯＤ』"	1
+decrypted/PCSG00423/eboot.bin#1759925	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1759925					"音ノ木坂学院でのライブで
+『ＧＯＯＤ』を１つ以上獲った"	"在音乃木坂学院的演出中
+获得1个以上『ＧＯＯＤ』"	1
+decrypted/PCSG00423/eboot.bin#1760053	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1760053					"音ノ木坂学院でのライブで
+『ＧＯＯＤ』を１つ以上獲った"	"在音乃木坂学院的演出中
+获得1个以上『ＧＯＯＤ』"	1
+decrypted/PCSG00423/eboot.bin#1760265	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1760265					"音ノ木坂のアピール…
+それでは伝統があると
+いうのはいかがでしょう？"	"音乃木坂的魅力…
+那么突出传统
+您觉得怎么样呢？"	1
+decrypted/PCSG00423/eboot.bin#1760861	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1760861					"μ'sをもっと
+人気者にするアイデアを
+思いついたにゃ！"	"我想到了一个让μ's
+更受欢迎的
+好点子喵！"	1
+decrypted/PCSG00423/eboot.bin#1760989	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1760989					"音ノ木坂学院でのライブで
+『花陽』の意見を採用した"	"在音乃木坂学院的演出中
+采纳了『花阳』的意见"	1
+decrypted/PCSG00423/eboot.bin#1761117	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1761117					"音ノ木坂学院でのライブで
+『真姫』の意見を採用した"	"在音乃木坂学院的演出中
+采纳了『真姬』的意见"	1
+decrypted/PCSG00423/eboot.bin#1761245	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1761245					"音ノ木坂学院でのライブで
+『凛』の意見を採用した"	"在音乃木坂学院的演出中
+采纳了『凛』的意见"	1
+decrypted/PCSG00423/eboot.bin#1761457	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1761457					"衣装だけど
+ほつれやすい生地だと
+気になる場所が多くて。"	"服装方面，
+容易脱线的布料
+有很多地方让人在意呢。"	1
+decrypted/PCSG00423/eboot.bin#1762053	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1762053					"メンバーも９人になり
+屋上もずいぶんにぎやかに
+なったと思いまして。"	"成员也增加到9人了，
+感觉屋顶也变得
+热闹起来了呢。"	1
+decrypted/PCSG00423/eboot.bin#1762181	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1762181					"音ノ木坂学院でのライブで
+『穂乃果』の意見を採用した"	"在音乃木坂学院的演出中
+采纳了『穗乃果』的意见"	1
+decrypted/PCSG00423/eboot.bin#1762309	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1762309					"音ノ木坂学院でのライブで
+『絵里』の意見を採用した"	"在音乃木坂学院的演出中
+采纳了『绘里』的意见"	1
+decrypted/PCSG00423/eboot.bin#1762437	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1762437					"音ノ木坂学院でのライブで
+『海未』の意見を採用した"	"在音乃木坂学院的演出中
+采纳了『海未』的意见"	1
+decrypted/PCSG00423/eboot.bin#1762649	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1762649					"女帝の正位置や。
+思いやりや母性を意味する
+カードなんよ。"	"女皇的正位呀。
+这是一张代表体贴与母性的
+牌哦。"	1
+decrypted/PCSG00423/eboot.bin#1762777	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1762777					"音ノ木坂学院でのライブで
+『ＧＯＯＤ』を２つ以上獲った"	"在音乃木坂学院的演出中
+获得2个以上『ＧＯＯＤ』"	1
+decrypted/PCSG00423/eboot.bin#1762905	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1762905					"音ノ木坂学院でのライブで
+『ＧＯＯＤ』を２つ以上獲った"	"在音乃木坂学院的演出中
+获得2个以上『ＧＯＯＤ』"	1
+decrypted/PCSG00423/eboot.bin#1763033	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1763033					"音ノ木坂学院でのライブで
+『ＧＯＯＤ』を２つ以上獲った"	"在音乃木坂学院的演出中
+获得2个以上『ＧＯＯＤ』"	1
+decrypted/PCSG00423/eboot.bin#1763245	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1763245					"だいぶ多めに
+プリントしたのね。
+ホントに配りきれる？"	"印得还真多呢。
+真的能
+发完吗？"	1
+decrypted/PCSG00423/eboot.bin#1763373	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1763373					"音ノ木坂学院でのライブで
+５回以上意見を採用した"	"在音乃木坂学院的演出中
+采纳了5次以上意见"	1
+decrypted/PCSG00423/eboot.bin#1763501	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1763501					"音ノ木坂学院でのライブで
+５回以上意見を採用した"	"在音乃木坂学院的演出中
+采纳了5次以上意见"	1
+decrypted/PCSG00423/eboot.bin#1763629	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1763629					"音ノ木坂学院でのライブで
+５回以上意見を採用した"	"在音乃木坂学院的演出中
+采纳了5次以上意见"	1
+decrypted/PCSG00423/eboot.bin#1763841	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1763841					"今日のおやつは、
+みたらし団子です！"	"今天的点心，
+是御手洗团子！"	1
+decrypted/PCSG00423/eboot.bin#1764437	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1764437					"今日はチラシに載せる
+写真を撮るって
+聞いてたんだけど…"	"听说今天要拍
+印在传单上的
+照片来着…"	1
+decrypted/PCSG00423/eboot.bin#1765033	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1765033					"いつ来ても
+ここの空気は
+いいものですね。"	"无论什么时候来，
+这里的空气
+都这么好呢。"	1
+decrypted/PCSG00423/eboot.bin#1765629	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1765629					"さあ！　もうすぐ
+ライブの時間だよ！"	"来吧！　马上就到
+演出的时间了哦！"	1
+decrypted/PCSG00423/eboot.bin#1766225	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1766225					"ことりが私たちのために
+作ってくれた衣装。
+ステキなデザインよね。"	"小鸟为我们
+制作的服装。
+真是很棒的设计呢。"	1
+decrypted/PCSG00423/eboot.bin#1766821	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1766821					"凛ちゃんは
+元気いっぱいって
+感じやな♪"	"凛酱给人一种
+精力充沛的
+感觉呀♪"	1
+decrypted/PCSG00423/eboot.bin#1767417	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1767417					"ほ、穂乃果ちゃん！
+急に呼び出しだなんて……
+何か大変なことでも！？"	"穗、穗乃果酱！
+突然把大家叫过来……
+是发生什么大事了吗！？"	1
+decrypted/PCSG00423/eboot.bin#1768013	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1768013					"まったく！
+お昼休みまで練習しないと
+いけないのよ～！"	"真是的！
+连午休时间都要
+用来练习不可哦～！"	1
+decrypted/PCSG00423/eboot.bin#1768609	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1768609					"小さい頃からずっと
+稽古の毎日でしたから……"	"因为从小时候起
+就每天都在练习……"	1
+decrypted/PCSG00423/eboot.bin#1769205	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1769205					"まずはμ'sの
+いいところを伸ばすって
+いうのはどうかな？"	"首先把μ's的
+优点发扬光大
+怎么样呢？"	1
+decrypted/PCSG00423/eboot.bin#1769801	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1769801					"アイドルは
+向上心が大事なのよ！"	"偶像是
+很看重上进心的哦！"	1
+decrypted/PCSG00423/eboot.bin#1769929	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1769929					"AKIHABARA SUMMER FESTAで
+楽曲『No brand girls』を披露した "	"在AKIHABARA SUMMER FESTA中
+演唱了曲目『No brand girls』"	1
+decrypted/PCSG00423/eboot.bin#1770057	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1770057					"AKIHABARA SUMMER FESTAで
+楽曲『No brand girls』を披露した "	"在AKIHABARA SUMMER FESTA中
+演唱了曲目『No brand girls』"	1
+decrypted/PCSG00423/eboot.bin#1770185	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1770185					"AKIHABARA SUMMER FESTAで
+楽曲『No brand girls』を披露した "	"在AKIHABARA SUMMER FESTA中
+演唱了曲目『No brand girls』"	1
+decrypted/PCSG00423/eboot.bin#1770397	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1770397					"ふふっ♪
+エリちは、いっつも
+モテモテやんな♪"	"呵呵♪
+小绘里一直都
+很受欢迎呀♪"	1
+decrypted/PCSG00423/eboot.bin#1770525	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1770525					"AKIHABARA SUMMER FESTAで
+『花陽』の意見を２回以上採用した"	"在AKIHABARA SUMMER FESTA中
+采纳了2次以上『花阳』的意见"	1
+decrypted/PCSG00423/eboot.bin#1770653	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1770653					"AKIHABARA SUMMER FESTAで
+『絵里』の意見を２回以上採用した"	"在AKIHABARA SUMMER FESTA中
+采纳了2次以上『绘里』的意见"	1
+decrypted/PCSG00423/eboot.bin#1770781	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1770781					"AKIHABARA SUMMER FESTAで
+『希』の意見を２回以上採用した"	"在AKIHABARA SUMMER FESTA中
+采纳了2次以上『希』的意见"	1
+decrypted/PCSG00423/eboot.bin#1770993	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1770993					"で？
+アレンジってどうやるの？"	"然后呢？
+编曲要怎么做？"	1
+decrypted/PCSG00423/eboot.bin#1771121	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1771121					"AKIHABARA SUMMER FESTA
+ステージ３で
+『ユニットフィーチャー』を行い
+『EXCELLENT』を獲った"	"在AKIHABARA SUMMER FESTA
+第3场演出中
+触发『组合特写』并
+获得了『EXCELLENT』"	1
+decrypted/PCSG00423/eboot.bin#1771249	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1771249					"AKIHABARA SUMMER FESTA
+ステージ３で
+『ユニットフィーチャー』を行い
+『EXCELLENT』を獲った"	"在AKIHABARA SUMMER FESTA
+第3场演出中
+触发『组合特写』并
+获得了『EXCELLENT』"	1
+decrypted/PCSG00423/eboot.bin#1771377	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1771377					"AKIHABARA SUMMER FESTA
+ステージ３で
+『ユニットフィーチャー』を行い
+『EXCELLENT』を獲った"	"在AKIHABARA SUMMER FESTA
+第3场演出中
+触发『组合特写』并
+获得了『EXCELLENT』"	1
+decrypted/PCSG00423/eboot.bin#1771589	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1771589					"ＰＶを見てくれた人が
+こんなに遠いところにも
+いるんだね。"	"原来这么远的地方
+也有看过我们PV的
+人啊。"	1
+decrypted/PCSG00423/eboot.bin#1772185	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1772185					"お手本見たいわよね？
+スーパーアイドルの
+スマイル。"	"想看示范吧？
+超级偶像的
+微笑。"	1
+decrypted/PCSG00423/eboot.bin#1772781	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1772781					"気になったんやろ。
+ス・タ・イ・ル。"	"很在意吧。
+身·材·曲·线。"	1
+decrypted/PCSG00423/eboot.bin#1773377	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1773377					"南の島でライブも終了
+これからの私たちは？"	"南国岛屿的演出也结束了
+接下来的我们会如何？"	1
+decrypted/PCSG00423/eboot.bin#1773973	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1773973					"南の島でライブも終了
+これからの私たちは？"	"南国岛屿的演出也结束了
+接下来的我们会如何？"	1
+decrypted/PCSG00423/eboot.bin#1774569	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1774569					"南の島でライブも終了
+これからの私たちは？"	"南国岛屿的演出也结束了
+接下来的我们会如何？"	1
+decrypted/PCSG00423/eboot.bin#1781408	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1781408					リズム譜面	节奏谱面	1
+decrypted/PCSG00423/eboot.bin#1781424	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1781424					Ｓリズム譜面	Ｓ节奏谱面	1
+decrypted/PCSG00423/eboot.bin#1781444	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1781444					応援譜面	应援谱面	1
+decrypted/PCSG00423/eboot.bin#1781460	eboot_japanese_candidate	PCSG00423		decrypted/PCSG00423/eboot.bin	eboot.bin			1781460					Ｓ応援譜面	Ｓ应援谱面	1

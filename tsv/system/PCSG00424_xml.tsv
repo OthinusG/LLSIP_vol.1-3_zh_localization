@@ -1,0 +1,93 @@
+id	kind	volume	scene	path	file	entry	row	offset	key	speaker_ja	voice	flag	ja	zh	in_scope
+app/PCSG00424/sce_sys/changeinfo/changeinfo.xml/1/changes	xml	PCSG00424		app/PCSG00424/sce_sys/changeinfo/changeinfo.xml	changeinfo.xml				1/changes				"
+  
+   【システムの調整と不具合の修正】
+   <ul>
+   <li> 新規ダウンロードコンテンツの対応 </li>
+   <li> パッチ1.03の不具合修正<br>　※配信予定の衣装『Snow halation』及び<br>　　配信ギミックを使用するのに<br>　　本バージョン以上のアップデートが必要になります※ </li>
+   <li> 一部モデル調整 </li>
+   <li> その他、細かい不具合の修正 </li>
+   </ul>
+  
+ "	"
+  
+   【系统调整与故障修复】
+   <ul>
+   <li> 新增对追加下载内容的支持 </li>
+   <li> 修复1.03补丁的故障<br>　※使用预定发布的服装『Snow halation』及<br>　　发布舞台机关需要<br>　　更新至本版本或以上※ </li>
+   <li> 部分模型调整 </li>
+   <li> 其他细微故障修复 </li>
+   </ul>
+  
+ "	1
+app/PCSG00424/sce_sys/changeinfo/changeinfo.xml/2/changes	xml	PCSG00424		app/PCSG00424/sce_sys/changeinfo/changeinfo.xml	changeinfo.xml				2/changes				"
+  
+   【システムの調整と不具合の修正】
+   <ul>
+   <li> 新規ダウンロードコンテンツの対応<br>　※配信予定の衣装『Snow halation』を使用するのに<br>　　本バージョン以上のアップデートが必要になります※ </li>
+   <li> 一部モデル/モーションの調整 </li>
+   <li> 一部楽曲のカメラワークの調整 </li>
+   <li> その他、細かい不具合の修正 </li>
+   </ul>
+  
+ "	"
+  
+   【系统调整与故障修复】
+   <ul>
+   <li> 新增对追加下载内容的支持<br>　※使用预定发布的服装『Snow halation』需要<br>　　更新至本版本或以上※ </li>
+   <li> 部分模型/动作调整 </li>
+   <li> 部分曲目运镜调整 </li>
+   <li> 其他细微故障修复 </li>
+   </ul>
+  
+ "	1
+app/PCSG00424/sce_sys/changeinfo/changeinfo.xml/3/changes	xml	PCSG00424		app/PCSG00424/sce_sys/changeinfo/changeinfo.xml	changeinfo.xml				3/changes				"
+  
+   【システムの調整と不具合の修正】
+   <ul>
+   <li> 新規ダウンロードコンテンツの対応 </li>
+   <li> フリーライブPVモード、ストーリーAUTOモード、<br>部室トップ時に画面が暗くならないようになりました<br>※本体の省電力設定/スタンバイモード設定が優先されます※ </li>
+   <li> ライブミッションのヒドゥンルール時に<br>ライブフィーチャーのガイドが消失する不具合の修正 </li>
+   <li> ライブミッションのミラー譜面ルール時に<br>長押し判定が失敗してしまう不具合の修正 </li>
+   <li> その他、細かい不具合の修正 </li>
+   </ul>
+  
+ "	"
+  
+   【系统调整与故障修复】
+   <ul>
+   <li> 新增对追加下载内容的支持 </li>
+   <li> 自由演出PV模式、剧情AUTO模式、<br>社团活动室主界面下画面不再变暗<br>※以主机的省电设置/待机模式设置为准※ </li>
+   <li> 修复演出任务隐藏规则下<br>Live Feature引导消失的故障 </li>
+   <li> 修复演出任务镜像谱面规则下<br>长按判定失败的故障 </li>
+   <li> 其他细微故障修复 </li>
+   </ul>
+  
+ "	1
+app/PCSG00424/sce_sys/changeinfo/changeinfo.xml/4/changes	xml	PCSG00424		app/PCSG00424/sce_sys/changeinfo/changeinfo.xml	changeinfo.xml				4/changes				"
+  
+   【各種調整及び不具合の修正】
+   <ul>
+   <li> ライブミッションのバランス調整 </li>
+   <li> 動作の安定化対応 </li>
+   </ul>
+  
+ "	"
+  
+   【各项调整及故障修复】
+   <ul>
+   <li> 演出任务平衡性调整 </li>
+   <li> 运行稳定性优化 </li>
+   </ul>
+  
+ "	1
+app/PCSG00424/sce_sys/livearea/contents/template.xml/11/background	xml	PCSG00424		app/PCSG00424/sce_sys/livearea/contents/template.xml	template.xml				11/background				info_bar.png		0
+app/PCSG00424/sce_sys/livearea/contents/template.xml/13/str	xml	PCSG00424		app/PCSG00424/sce_sys/livearea/contents/template.xml	template.xml				13/str				"「ラブライブ！」TVアニメ2期 Blu-ray 第1巻に
+「それは僕たちの奇跡」コスチュームを入手できる
+プロダクトコードがついてくる！"	"「Love Live!」TV动画第2季 Blu-ray 第1卷
+附赠可获得「それは僕たちの奇跡」服装的
+兑换码！"	1
+app/PCSG00424/sce_sys/livearea/contents/template.xml/2/image	xml	PCSG00424		app/PCSG00424/sce_sys/livearea/contents/template.xml	template.xml				2/image				bg0.png		0
+app/PCSG00424/sce_sys/livearea/contents/template.xml/4/startup-image	xml	PCSG00424		app/PCSG00424/sce_sys/livearea/contents/template.xml	template.xml				4/startup-image				startup.png		0
+app/PCSG00424/sce_sys/livearea/contents/template.xml/7/background	xml	PCSG00424		app/PCSG00424/sce_sys/livearea/contents/template.xml	template.xml				7/background				contents_bunner.png		0
+app/PCSG00424/sce_sys/livearea/contents/template.xml/8/target	xml	PCSG00424		app/PCSG00424/sce_sys/livearea/contents/template.xml	template.xml				8/target				http://www.lovelive-anime.jp/		0

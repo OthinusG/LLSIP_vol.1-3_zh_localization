@@ -1,0 +1,55 @@
+id	kind	volume	scene	path	file	entry	row	offset	key	speaker_ja	voice	flag	ja	zh	in_scope
+addcont/PCSG00422/0004GIMMKADOSP01/dlc_info.bin/title	dlc_info	PCSG00422		addcont/PCSG00422/0004GIMMKADOSP01/dlc_info.bin	dlc_info.bin			3	title				ステージを彩るスペシャルギミック	点缀舞台的特别舞台机关	1
+addcont/PCSG00422/0004GIMMKADOSP01/dlc_info.bin/description	dlc_info	PCSG00422		addcont/PCSG00422/0004GIMMKADOSP01/dlc_info.bin	dlc_info.bin			55	description				"ステージギミック
+『アルパカちゃん』"	"舞台机关
+『小羊驼』"	1
+addcont/PCSG00422/0021COSTAMIAOR02/dlc_info.bin/title	dlc_info	PCSG00422		addcont/PCSG00422/0021COSTAMIAOR02/dlc_info.bin	dlc_info.bin			3	title				あみあみ コスチューム Vol.2	AmiAmi 服装 Vol.2	1
+addcont/PCSG00422/0021COSTAMIAOR02/dlc_info.bin/description	dlc_info	PCSG00422		addcont/PCSG00422/0021COSTAMIAOR02/dlc_info.bin	dlc_info.bin			44	description				"衣装
+『あみあみ
+　BiBi Ver』"	"服装
+『AmiAmi
+　BiBi Ver』"	1
+addcont/PCSG00422/0027STAGKADOSP01/dlc_info.bin/title	dlc_info	PCSG00422		addcont/PCSG00422/0027STAGKADOSP01/dlc_info.bin	dlc_info.bin			3	title				電撃G'sマガジン2014年10月号特典	电击G's Magazine 2014年10月号特典	1
+addcont/PCSG00422/0027STAGKADOSP01/dlc_info.bin/description	dlc_info	PCSG00422		addcont/PCSG00422/0027STAGKADOSP01/dlc_info.bin	dlc_info.bin			49	description				"ステージ
+『サンシャイン』"	"舞台
+『阳光』"	1
+addcont/PCSG00422/0033COSTKADOSP03/dlc_info.bin/title	dlc_info	PCSG00422		addcont/PCSG00422/0033COSTKADOSP03/dlc_info.bin	dlc_info.bin			3	title				電撃G'sマガジン2015年4月号特典	电击G's Magazine 2015年4月号特典	1
+addcont/PCSG00422/0033COSTKADOSP03/dlc_info.bin/description	dlc_info	PCSG00422		addcont/PCSG00422/0033COSTKADOSP03/dlc_info.bin	dlc_info.bin			48	description				"衣装
+『Snow halation』
+ギミック
+『クリスタル』『スノウライト』
+
+※ご注意※
+このDLCはバージョン1.04以上の
+アップデートが必要となります。"	"服装
+『Snow halation』
+舞台机关
+『水晶』『雪之灯』
+
+※注意※
+使用本DLC需要更新至
+1.04以上版本。"	1
+addcont/PCSG00422/0034COSTKADOSP04/dlc_info.bin/title	dlc_info	PCSG00422		addcont/PCSG00422/0034COSTKADOSP04/dlc_info.bin	dlc_info.bin			3	title				電撃G'sコミックVol.7特典	电击G's Comic Vol.7特典	1
+addcont/PCSG00422/0034COSTKADOSP04/dlc_info.bin/description	dlc_info	PCSG00422		addcont/PCSG00422/0034COSTKADOSP04/dlc_info.bin	dlc_info.bin			39	description				"衣装
+『僕らのLIVE 君とのLIFE』"	"服装
+『僕らのLIVE 君とのLIFE』"	1
+addcont/PCSG00422/0043SET2KADOSP06/dlc_info.bin/title	dlc_info	PCSG00422		addcont/PCSG00422/0043SET2KADOSP06/dlc_info.bin	dlc_info.bin			3	title				「僕らのLIVE 君とのLIFE」楽曲＆ステージ＆ギミック	「僕らのLIVE 君とのLIFE」曲目＆舞台＆舞台机关	1
+addcont/PCSG00422/0043SET2KADOSP06/dlc_info.bin/description	dlc_info	PCSG00422		addcont/PCSG00422/0043SET2KADOSP06/dlc_info.bin	dlc_info.bin			76	description				"楽曲
+『僕らのLIVE 君とのLIFE』
+ステージ
+『僕らのLIVE 君とのLIFE』
+ギミック
+『エアバルーン』"	"曲目
+『僕らのLIVE 君とのLIFE』
+舞台
+『僕らのLIVE 君とのLIFE』
+舞台机关
+『热气球』"	1
+addcont/PCSG00422/0044SET3KADOSP07/dlc_info.bin/title	dlc_info	PCSG00422		addcont/PCSG00422/0044SET3KADOSP07/dlc_info.bin	dlc_info.bin			3	title				「Snow halation」楽曲＆ステージ	「Snow halation」曲目＆舞台	1
+addcont/PCSG00422/0044SET3KADOSP07/dlc_info.bin/description	dlc_info	PCSG00422		addcont/PCSG00422/0044SET3KADOSP07/dlc_info.bin	dlc_info.bin			47	description				"楽曲
+『Snow halation』
+ステージ
+『Snow halation』"	"曲目
+『Snow halation』
+舞台
+『Snow halation』"	1

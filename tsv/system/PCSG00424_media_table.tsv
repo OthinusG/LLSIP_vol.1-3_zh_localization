@@ -1,0 +1,781 @@
+id	kind	volume	scene	path	file	entry	row	offset	key	speaker_ja	voice	flag	ja	zh	in_scope
+app/PCSG00424/media/costume_.bin/0/0	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			32	0/0				No brand girls	No brand girls	1
+app/PCSG00424/media/costume_.bin/0/1	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			96	0/1				No brand girls	No brand girls	1
+app/PCSG00424/media/costume_.bin/0/2	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			160	0/2				No brand girls	No brand girls	1
+app/PCSG00424/media/costume_.bin/1/0	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			248	1/0				音ノ木坂学院制服（冬服）	音乃木坂学院制服（冬装）	1
+app/PCSG00424/media/costume_.bin/1/1	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			312	1/1				音ノ木坂学院制服（冬服）	音乃木坂学院制服（冬装）	1
+app/PCSG00424/media/costume_.bin/1/2	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			376	1/2				音ノ木坂学院制服（冬服）	音乃木坂学院制服（冬装）	1
+app/PCSG00424/media/costume_.bin/2/0	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			464	2/0				僕らは今のなかで	我们活在当下	1
+app/PCSG00424/media/costume_.bin/2/1	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			528	2/1				僕らは今のなかで	我们活在当下	1
+app/PCSG00424/media/costume_.bin/2/2	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			592	2/2				僕らは今のなかで	我们活在当下	1
+app/PCSG00424/media/costume_.bin/3/0	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			680	3/0				Music S.T.A.R.T!!	Music S.T.A.R.T!!	1
+app/PCSG00424/media/costume_.bin/3/1	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			744	3/1				Music S.T.A.R.T!!	Music S.T.A.R.T!!	1
+app/PCSG00424/media/costume_.bin/3/2	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			808	3/2				Music S.T.A.R.T!!	Music S.T.A.R.T!!	1
+app/PCSG00424/media/costume_.bin/4/0	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			896	4/0				Shangri-La Shower	Shangri-La Shower	1
+app/PCSG00424/media/costume_.bin/4/1	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			960	4/1				Shangri-La Shower	Shangri-La Shower	1
+app/PCSG00424/media/costume_.bin/4/2	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1024	4/2				Shangri-La Shower	Shangri-La Shower	1
+app/PCSG00424/media/costume_.bin/5/0	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1112	5/0				Wonderful Rush	Wonderful Rush	1
+app/PCSG00424/media/costume_.bin/5/1	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1176	5/1				Wonderful Rush	Wonderful Rush	1
+app/PCSG00424/media/costume_.bin/5/2	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1240	5/2				Wonderful Rush	Wonderful Rush	1
+app/PCSG00424/media/costume_.bin/6/0	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1328	6/0				音ノ木坂学院制服（夏服）	音乃木坂学院制服（夏装）	1
+app/PCSG00424/media/costume_.bin/6/1	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1392	6/1				音ノ木坂学院制服（夏服）	音乃木坂学院制服（夏装）	1
+app/PCSG00424/media/costume_.bin/6/2	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1456	6/2				音ノ木坂学院制服（夏服）	音乃木坂学院制服（夏装）	1
+app/PCSG00424/media/costume_.bin/7/0	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1544	7/0				Printemps STYLE	Printemps STYLE	1
+app/PCSG00424/media/costume_.bin/7/1	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1608	7/1				Printemps STYLE	Printemps STYLE	1
+app/PCSG00424/media/costume_.bin/7/2	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1672	7/2				Printemps STYLE	Printemps STYLE	1
+app/PCSG00424/media/costume_.bin/8/0	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1760	8/0				BiBi STYLE	BiBi STYLE	1
+app/PCSG00424/media/costume_.bin/8/1	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1824	8/1				BiBi STYLE	BiBi STYLE	1
+app/PCSG00424/media/costume_.bin/8/2	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1888	8/2				BiBi STYLE	BiBi STYLE	1
+app/PCSG00424/media/costume_.bin/9/0	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			1976	9/0				lily white STYLE	lily white STYLE	1
+app/PCSG00424/media/costume_.bin/9/1	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			2040	9/1				lily white STYLE	lily white STYLE	1
+app/PCSG00424/media/costume_.bin/9/2	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			2104	9/2				lily white STYLE	lily white STYLE	1
+app/PCSG00424/media/costume_.bin/10/0	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			2192	10/0				水着	泳装	1
+app/PCSG00424/media/costume_.bin/10/1	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			2256	10/1				水着	泳装	1
+app/PCSG00424/media/costume_.bin/10/2	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			2320	10/2				水着	泳装	1
+app/PCSG00424/media/costume_.bin/11/0	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			2408	11/0				Snow halation	Snow halation	1
+app/PCSG00424/media/costume_.bin/11/1	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			2472	11/1				Snow halation	Snow halation	1
+app/PCSG00424/media/costume_.bin/11/2	media_table	PCSG00424		app/PCSG00424/media/costume_.bin	costume_.bin			2536	11/2				Snow halation	Snow halation	1
+app/PCSG00424/media/gimmick_.bin/0/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			32	0/0				グリーンライト	绿灯	1
+app/PCSG00424/media/gimmick_.bin/1/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			88	1/0				レッドライト	红灯	1
+app/PCSG00424/media/gimmick_.bin/2/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			144	2/0				ブルーライト	蓝灯	1
+app/PCSG00424/media/gimmick_.bin/3/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			200	3/0				カラフルライト	彩色灯光	1
+app/PCSG00424/media/gimmick_.bin/4/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			256	4/0				スターライト	星光	1
+app/PCSG00424/media/gimmick_.bin/5/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			312	5/0				カラースター	彩色星星	1
+app/PCSG00424/media/gimmick_.bin/6/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			368	6/0				ハートライト	爱心灯	1
+app/PCSG00424/media/gimmick_.bin/7/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			424	7/0				カラーハート	彩色爱心	1
+app/PCSG00424/media/gimmick_.bin/8/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			480	8/0				メロディライト	旋律灯	1
+app/PCSG00424/media/gimmick_.bin/9/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			536	9/0				カラーメロディ	彩色旋律	1
+app/PCSG00424/media/gimmick_.bin/10/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			592	10/0				ピュアスノウ	纯白雪花	1
+app/PCSG00424/media/gimmick_.bin/11/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			648	11/0				ラブスノウ	爱之雪花	1
+app/PCSG00424/media/gimmick_.bin/12/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			704	12/0				カラーストーム	彩色风暴	1
+app/PCSG00424/media/gimmick_.bin/13/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			760	13/0				シルバーフロウ	银色流光	1
+app/PCSG00424/media/gimmick_.bin/14/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			816	14/0				ゴールドフロウ	金色流光	1
+app/PCSG00424/media/gimmick_.bin/15/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			872	15/0				バブルブロウ	泡泡吹拂	1
+app/PCSG00424/media/gimmick_.bin/16/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			928	16/0				ピンキーバブル	粉红泡泡	1
+app/PCSG00424/media/gimmick_.bin/17/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			984	17/0				ファイアタワー	火焰塔	1
+app/PCSG00424/media/gimmick_.bin/18/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1040	18/0				アイスファイア	冰焰	1
+app/PCSG00424/media/gimmick_.bin/19/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1096	19/0				ファイアポッド	火焰舱	1
+app/PCSG00424/media/gimmick_.bin/20/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1152	20/0				ブルーファイア	蓝焰	1
+app/PCSG00424/media/gimmick_.bin/21/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1208	21/0				スフィアライト	球形灯	1
+app/PCSG00424/media/gimmick_.bin/22/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1264	22/0				カラースフィア	彩色球灯	1
+app/PCSG00424/media/gimmick_.bin/23/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1320	23/0				ライトツリー	灯光树	1
+app/PCSG00424/media/gimmick_.bin/24/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1376	24/0				カラフルツリー	彩色树	1
+app/PCSG00424/media/gimmick_.bin/25/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1432	25/0				グリーンウッド	绿树	1
+app/PCSG00424/media/gimmick_.bin/26/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1488	26/0				カラフルウッド	彩色树林	1
+app/PCSG00424/media/gimmick_.bin/27/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1544	27/0				ハートボックス	爱心礼盒	1
+app/PCSG00424/media/gimmick_.bin/28/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1600	28/0				カラフルハート	彩色爱心	1
+app/PCSG00424/media/gimmick_.bin/29/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1656	29/0				バルーンポール	气球柱	1
+app/PCSG00424/media/gimmick_.bin/30/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1712	30/0				トゥインクル	闪烁星光	1
+app/PCSG00424/media/gimmick_.bin/31/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1768	31/0				リンガーベル	手摇铃	1
+app/PCSG00424/media/gimmick_.bin/32/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1824	32/0				ツインベル	双铃	1
+app/PCSG00424/media/gimmick_.bin/33/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1880	33/0				ライトアロー	光之箭	1
+app/PCSG00424/media/gimmick_.bin/34/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1936	34/0				シャボンハート	肥皂泡爱心	1
+app/PCSG00424/media/gimmick_.bin/35/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			1992	35/0				エアバタフライ	空中蝴蝶	1
+app/PCSG00424/media/gimmick_.bin/36/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			2048	36/0				ハートシャワー	爱心雨	1
+app/PCSG00424/media/gimmick_.bin/37/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			2104	37/0				ライトタワー	灯塔	1
+app/PCSG00424/media/gimmick_.bin/38/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			2160	38/0				スクロール	卷轴	1
+app/PCSG00424/media/gimmick_.bin/39/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			2216	39/0				ハートウォール	爱心墙	1
+app/PCSG00424/media/gimmick_.bin/40/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			2272	40/0				スプライト	精灵光	1
+app/PCSG00424/media/gimmick_.bin/41/0	media_table	PCSG00424		app/PCSG00424/media/gimmick_.bin	gimmick_.bin			2328	41/0				レインボウ	彩虹	1
+app/PCSG00424/media/lock_.bin/0/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			24	0/0				"「フリーライブ」が
+解放されました。"	"已解锁
+「自由演出」。"	1
+app/PCSG00424/media/lock_.bin/1/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			168	1/0				"「ライブミッション」が
+解放されました。"	"已解锁
+「演出任务」。"	1
+app/PCSG00424/media/lock_.bin/2/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			312	2/0				"「部室」が
+解放されました。"	"已解锁
+「社团活动室」。"	1
+app/PCSG00424/media/lock_.bin/3/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			456	3/0				"楽曲
+「No brand girls」が
+解放されました。"	"已解锁
+曲目
+「No brand girls」。"	1
+app/PCSG00424/media/lock_.bin/4/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			600	4/0				"楽曲
+「START:DASH!!」が
+解放されました。"	"已解锁
+曲目
+「START:DASH!!」。"	1
+app/PCSG00424/media/lock_.bin/5/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			744	5/0				"楽曲
+「Music S.T.A.R.T!!」が
+解放されました。"	"已解锁
+曲目
+「Music S.T.A.R.T!!」。"	1
+app/PCSG00424/media/lock_.bin/6/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			888	6/0				"楽曲
+「Shangri-La Shower」が
+解放されました。"	"已解锁
+曲目
+「Shangri-La Shower」。"	1
+app/PCSG00424/media/lock_.bin/7/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			1032	7/0				"楽曲
+「Pure girls project」が
+解放されました。"	"已解锁
+曲目
+「Pure girls project」。"	1
+app/PCSG00424/media/lock_.bin/8/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			1176	8/0				"楽曲
+「Cutie Panther」が
+解放されました。"	"已解锁
+曲目
+「Cutie Panther」。"	1
+app/PCSG00424/media/lock_.bin/9/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			1320	9/0				"楽曲
+「微熱からMystery」が
+解放されました。"	"已解锁
+曲目
+「从微热开始的Mystery」。"	1
+app/PCSG00424/media/lock_.bin/10/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			1464	10/0				"楽曲
+「愛は太陽じゃない？」が
+解放されました。"	"已解锁
+曲目
+「爱不就是太阳吗？」。"	1
+app/PCSG00424/media/lock_.bin/11/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			1608	11/0				"楽曲
+「スピカテリブル」が
+解放されました。"	"已解锁
+曲目
+「Spica Terrible」。"	1
+app/PCSG00424/media/lock_.bin/12/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			1752	12/0				"楽曲
+「孤独なHeaven」が
+解放されました。"	"已解锁
+曲目
+「孤独的Heaven」。"	1
+app/PCSG00424/media/lock_.bin/13/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			1896	13/0				"楽曲
+「ありふれた悲しみの果て」が
+解放されました。"	"已解锁
+曲目
+「平凡悲伤的尽头」。"	1
+app/PCSG00424/media/lock_.bin/14/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			2040	14/0				"楽曲
+「Daring!!」が
+解放されました。"	"已解锁
+曲目
+「Daring!!」。"	1
+app/PCSG00424/media/lock_.bin/15/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			2184	15/0				"楽曲
+「まほうつかいはじめました！」が
+解放されました。"	"已解锁
+曲目
+「开始当魔法师了！」。"	1
+app/PCSG00424/media/lock_.bin/16/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			2328	16/0				"楽曲
+「私たちは未来の花」が
+解放されました。"	"已解锁
+曲目
+「我们是未来的花朵」。"	1
+app/PCSG00424/media/lock_.bin/17/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			2472	17/0				"楽曲
+「純愛レンズ」が
+解放されました。"	"已解锁
+曲目
+「纯爱镜头」。"	1
+app/PCSG00424/media/lock_.bin/18/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			2616	18/0				"楽曲
+「恋のシグナルRin rin rin!」が
+解放されました。"	"已解锁
+曲目
+「恋爱的信号Rin rin rin!」。"	1
+app/PCSG00424/media/lock_.bin/19/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			2760	19/0				"楽曲
+「No brand girls（GRP-Explosion Mix）」が
+解放されました。"	"已解锁
+曲目
+「No brand girls（GRP-Explosion Mix）」。"	1
+app/PCSG00424/media/lock_.bin/20/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			2904	20/0				"楽曲
+「START:DASH!!（Bitter-Sweet Mix）」が
+解放されました。"	"已解锁
+曲目
+「START:DASH!!（Bitter-Sweet Mix）」。"	1
+app/PCSG00424/media/lock_.bin/21/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			3048	21/0				"楽曲
+「Pure girls project（Super-Mondo Mix）」が
+解放されました。"	"已解锁
+曲目
+「Pure girls project（Super-Mondo Mix）」。"	1
+app/PCSG00424/media/lock_.bin/22/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			3192	22/0				"楽曲
+「Cutie Panther(Metal-Panther Mix)」が
+解放されました。"	"已解锁
+曲目
+「Cutie Panther(Metal-Panther Mix)」。"	1
+app/PCSG00424/media/lock_.bin/23/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			3336	23/0				"楽曲
+「微熱からMystery（TeKe-TeKe ELEKI Mix）」が
+解放されました。"	"已解锁
+曲目
+「从微热开始的Mystery（TeKe-TeKe ELEKI Mix）」。"	1
+app/PCSG00424/media/lock_.bin/24/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			3480	24/0				"衣装
+「No brand girls」が
+解放されました。"	"已解锁
+服装
+「No brand girls」。"	1
+app/PCSG00424/media/lock_.bin/25/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			3624	25/0				"衣装
+「音ノ木坂学院制服（冬服）」が
+解放されました。"	"已解锁
+服装
+「音乃木坂学院制服（冬装）」。"	1
+app/PCSG00424/media/lock_.bin/26/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			3768	26/0				"衣装
+「Music S.T.A.R.T!!」が
+解放されました。"	"已解锁
+服装
+「Music S.T.A.R.T!!」。"	1
+app/PCSG00424/media/lock_.bin/27/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			3912	27/0				"衣装
+「Shangri-La Shower」が
+解放されました。"	"已解锁
+服装
+「Shangri-La Shower」。"	1
+app/PCSG00424/media/lock_.bin/28/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			4056	28/0				"衣装
+「Printemps STYLE」が
+解放されました。"	"已解锁
+服装
+「Printemps STYLE」。"	1
+app/PCSG00424/media/lock_.bin/29/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			4200	29/0				"衣装
+「BiBi STYLE」が
+解放されました。"	"已解锁
+服装
+「BiBi STYLE」。"	1
+app/PCSG00424/media/lock_.bin/30/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			4344	30/0				"衣装
+「lily white STYLE」が
+解放されました。"	"已解锁
+服装
+「lily white STYLE」。"	1
+app/PCSG00424/media/lock_.bin/31/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			4488	31/0				"衣装
+「水着」が
+解放されました。"	"已解锁
+服装
+「泳装」。"	1
+app/PCSG00424/media/lock_.bin/48/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			6936	48/0				"ベースステージ
+ステージパーツ
+ステージギミック
+「シティーホール」
+が解放されました。"	"已解锁
+基础舞台
+舞台部件
+舞台机关
+「城市大厅」。"	1
+app/PCSG00424/media/lock_.bin/49/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			7080	49/0				"ベースステージ
+ステージパーツ
+ステージギミック
+「リゾート」
+が解放されました。"	"已解锁
+基础舞台
+舞台部件
+舞台机关
+「度假村」。"	1
+app/PCSG00424/media/lock_.bin/50/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			7224	50/0				"ベースステージ
+ステージギミック
+「アンコール」
+が解放されました。"	"已解锁
+基础舞台
+舞台机关
+「安可」。"	1
+app/PCSG00424/media/lock_.bin/51/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			7368	51/0				"「ボイスコレクション33」
+が解放されました。"	"已解锁
+「语音收藏33」。"	1
+app/PCSG00424/media/lock_.bin/52/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			7512	52/0				"ステージギミック
+「カラフルライト」
+が解放されました。"	"已解锁
+舞台机关
+「彩色灯光」。"	1
+app/PCSG00424/media/lock_.bin/53/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			7656	53/0				"「ボイスコレクション34」
+が解放されました。"	"已解锁
+「语音收藏34」。"	1
+app/PCSG00424/media/lock_.bin/54/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			7800	54/0				"ステージギミック
+「カラフルウッド」
+が解放されました。"	"已解锁
+舞台机关
+「彩色树林」。"	1
+app/PCSG00424/media/lock_.bin/55/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			7944	55/0				"「ボイスコレクション35」
+が解放されました。"	"已解锁
+「语音收藏35」。"	1
+app/PCSG00424/media/lock_.bin/56/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			8088	56/0				"ステージギミック
+「ラブスノウ」
+が解放されました。"	"已解锁
+舞台机关
+「爱之雪花」。"	1
+app/PCSG00424/media/lock_.bin/57/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			8232	57/0				"「ボイスコレクション36」
+が解放されました。"	"已解锁
+「语音收藏36」。"	1
+app/PCSG00424/media/lock_.bin/58/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			8376	58/0				"ステージギミック
+「カラーハート」
+が解放されました。"	"已解锁
+舞台机关
+「彩色爱心」。"	1
+app/PCSG00424/media/lock_.bin/59/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			8520	59/0				"「ボイスコレクション37」
+が解放されました。"	"已解锁
+「语音收藏37」。"	1
+app/PCSG00424/media/lock_.bin/60/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			8664	60/0				"楽曲
+「僕らは今のなかで （LittleMore-Rock Mix）」
+が解放されました。"	"已解锁
+曲目
+「我们活在当下 （LittleMore-Rock Mix）」。"	1
+app/PCSG00424/media/lock_.bin/61/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			8808	61/0				"「ボイスコレクション50」
+が解放されました。"	"已解锁
+「语音收藏50」。"	1
+app/PCSG00424/media/lock_.bin/62/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			8952	62/0				"ステージギミック
+「シルバーフロウ」
+が解放されました。"	"已解锁
+舞台机关
+「银色流光」。"	1
+app/PCSG00424/media/lock_.bin/63/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			9096	63/0				"「ボイスコレクション51」
+が解放されました。"	"已解锁
+「语音收藏51」。"	1
+app/PCSG00424/media/lock_.bin/64/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			9240	64/0				"ステージギミック
+「ブルーファイア」
+が解放されました。"	"已解锁
+舞台机关
+「蓝焰」。"	1
+app/PCSG00424/media/lock_.bin/65/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			9384	65/0				"「ボイスコレクション52」
+が解放されました。"	"已解锁
+「语音收藏52」。"	1
+app/PCSG00424/media/lock_.bin/66/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			9528	66/0				"ステージギミック
+「カラーメロディ」
+が解放されました。"	"已解锁
+舞台机关
+「彩色旋律」。"	1
+app/PCSG00424/media/lock_.bin/67/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			9672	67/0				"「ボイスコレクション53」
+が解放されました。"	"已解锁
+「语音收藏53」。"	1
+app/PCSG00424/media/lock_.bin/68/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			9816	68/0				"ステージギミック
+「ピンキーバブル」
+が解放されました。"	"已解锁
+舞台机关
+「粉红泡泡」。"	1
+app/PCSG00424/media/lock_.bin/69/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			9960	69/0				"「ボイスコレクション54」
+が解放されました。"	"已解锁
+「语音收藏54」。"	1
+app/PCSG00424/media/lock_.bin/70/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			10104	70/0				"楽曲
+「Wonderful Rush（Heavy-Rush Mix）」
+が解放されました。"	"已解锁
+曲目
+「Wonderful Rush（Heavy-Rush Mix）」。"	1
+app/PCSG00424/media/lock_.bin/71/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			10248	71/0				"「ボイスコレクション55」
+が解放されました。"	"已解锁
+「语音收藏55」。"	1
+app/PCSG00424/media/lock_.bin/72/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			10392	72/0				"ステージギミック
+「カラフルハート」
+が解放されました。"	"已解锁
+舞台机关
+「彩色爱心」。"	1
+app/PCSG00424/media/lock_.bin/73/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			10536	73/0				"「ボイスコレクション56」
+が解放されました。"	"已解锁
+「语音收藏56」。"	1
+app/PCSG00424/media/lock_.bin/74/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			10680	74/0				"ステージギミック
+「ゴールドフロウ」
+が解放されました。"	"已解锁
+舞台机关
+「金色流光」。"	1
+app/PCSG00424/media/lock_.bin/75/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			10824	75/0				"「ボイスコレクション57」
+が解放されました。"	"已解锁
+「语音收藏57」。"	1
+app/PCSG00424/media/lock_.bin/76/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			10968	76/0				"ステージギミック
+「カラースフィア」
+が解放されました。"	"已解锁
+舞台机关
+「彩色球灯」。"	1
+app/PCSG00424/media/lock_.bin/77/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			11112	77/0				"「ボイスコレクション58」
+が解放されました。"	"已解锁
+「语音收藏58」。"	1
+app/PCSG00424/media/lock_.bin/78/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			11256	78/0				"ステージギミック
+「レインボウ」
+が解放されました。"	"已解锁
+舞台机关
+「彩虹」。"	1
+app/PCSG00424/media/lock_.bin/79/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			11400	79/0				"「ボイスコレクション60」
+が解放されました。"	"已解锁
+「语音收藏60」。"	1
+app/PCSG00424/media/lock_.bin/80/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			11544	80/0				"楽曲
+「Music S.T.A.R.T!!（SKA-Feel Mix）」
+が解放されました。"	"已解锁
+曲目
+「Music S.T.A.R.T!!（SKA-Feel Mix）」。"	1
+app/PCSG00424/media/lock_.bin/81/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			11688	81/0				"「ボイスコレクション61」
+が解放されました。"	"已解锁
+「语音收藏61」。"	1
+app/PCSG00424/media/lock_.bin/82/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			11832	82/0				"「ボイスコレクション62」
+が解放されました。"	"已解锁
+「语音收藏62」。"	1
+app/PCSG00424/media/lock_.bin/83/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			11976	83/0				"「ボイスコレクション63」
+が解放されました。"	"已解锁
+「语音收藏63」。"	1
+app/PCSG00424/media/lock_.bin/84/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			12120	84/0				"「ボイスコレクション64」
+が解放されました。"	"已解锁
+「语音收藏64」。"	1
+app/PCSG00424/media/lock_.bin/85/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			12264	85/0				"「ボイスコレクション65」
+が解放されました。"	"已解锁
+「语音收藏65」。"	1
+app/PCSG00424/media/lock_.bin/86/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			12408	86/0				"「ボイスコレクション66」
+が解放されました。"	"已解锁
+「语音收藏66」。"	1
+app/PCSG00424/media/lock_.bin/87/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			12552	87/0				"「ボイスコレクション67」
+が解放されました。"	"已解锁
+「语音收藏67」。"	1
+app/PCSG00424/media/lock_.bin/88/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			12696	88/0				"「ボイスコレクション68」
+が解放されました。"	"已解锁
+「语音收藏68」。"	1
+app/PCSG00424/media/lock_.bin/89/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			12840	89/0				"「ボイスコレクション69」
+が解放されました。"	"已解锁
+「语音收藏69」。"	1
+app/PCSG00424/media/lock_.bin/90/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			12984	90/0				"「ボイスコレクション70」
+が解放されました。"	"已解锁
+「语音收藏70」。"	1
+app/PCSG00424/media/lock_.bin/91/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			13128	91/0				"「ボイスコレクション71」
+が解放されました。"	"已解锁
+「语音收藏71」。"	1
+app/PCSG00424/media/lock_.bin/92/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			13272	92/0				"「ボイスコレクション72」
+が解放されました。"	"已解锁
+「语音收藏72」。"	1
+app/PCSG00424/media/lock_.bin/93/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			13416	93/0				"「ボイスコレクション73」
+が解放されました。"	"已解锁
+「语音收藏73」。"	1
+app/PCSG00424/media/lock_.bin/94/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			13560	94/0				"「ボイスコレクション74」
+が解放されました。"	"已解锁
+「语音收藏74」。"	1
+app/PCSG00424/media/lock_.bin/95/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			13704	95/0				"「ボイスコレクション75」
+が解放されました。"	"已解锁
+「语音收藏75」。"	1
+app/PCSG00424/media/lock_.bin/96/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			13848	96/0				"「ボイスコレクション76」
+が解放されました。"	"已解锁
+「语音收藏76」。"	1
+app/PCSG00424/media/lock_.bin/97/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			13992	97/0				"「ボイスコレクション77」
+が解放されました。"	"已解锁
+「语音收藏77」。"	1
+app/PCSG00424/media/lock_.bin/98/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			14136	98/0				"「ボイスコレクション78」
+が解放されました。"	"已解锁
+「语音收藏78」。"	1
+app/PCSG00424/media/lock_.bin/99/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			14280	99/0				"「ボイスコレクション79」
+が解放されました。"	"已解锁
+「语音收藏79」。"	1
+app/PCSG00424/media/lock_.bin/100/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			14424	100/0				"「ボイスコレクション80」
+が解放されました。"	"已解锁
+「语音收藏80」。"	1
+app/PCSG00424/media/lock_.bin/101/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			14568	101/0				"「ボイスコレクション14」
+が解放されました。"	"已解锁
+「语音收藏14」。"	1
+app/PCSG00424/media/lock_.bin/102/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			14712	102/0				"「ボイスコレクション15」
+が解放されました。"	"已解锁
+「语音收藏15」。"	1
+app/PCSG00424/media/lock_.bin/103/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			14856	103/0				"「ボイスコレクション16」
+が解放されました。"	"已解锁
+「语音收藏16」。"	1
+app/PCSG00424/media/lock_.bin/104/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			15000	104/0				"「ボイスコレクション17」
+が解放されました。"	"已解锁
+「语音收藏17」。"	1
+app/PCSG00424/media/lock_.bin/105/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			15144	105/0				"「ボイスコレクション18」
+が解放されました。"	"已解锁
+「语音收藏18」。"	1
+app/PCSG00424/media/lock_.bin/106/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			15288	106/0				"「ボイスコレクション19」
+が解放されました。"	"已解锁
+「语音收藏19」。"	1
+app/PCSG00424/media/lock_.bin/107/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			15432	107/0				"「ボイスコレクション20」
+が解放されました。"	"已解锁
+「语音收藏20」。"	1
+app/PCSG00424/media/lock_.bin/108/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			15576	108/0				"「ボイスコレクション21」
+が解放されました。"	"已解锁
+「语音收藏21」。"	1
+app/PCSG00424/media/lock_.bin/109/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			15720	109/0				"「ボイスコレクション38」
+が解放されました。"	"已解锁
+「语音收藏38」。"	1
+app/PCSG00424/media/lock_.bin/110/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			15864	110/0				"「ボイスコレクション39」
+が解放されました。"	"已解锁
+「语音收藏39」。"	1
+app/PCSG00424/media/lock_.bin/111/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			16008	111/0				"「ボイスコレクション40」
+が解放されました。"	"已解锁
+「语音收藏40」。"	1
+app/PCSG00424/media/lock_.bin/112/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			16152	112/0				"「ボイスコレクション41」
+が解放されました。"	"已解锁
+「语音收藏41」。"	1
+app/PCSG00424/media/lock_.bin/113/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			16296	113/0				"「ボイスコレクション42」
+が解放されました。"	"已解锁
+「语音收藏42」。"	1
+app/PCSG00424/media/lock_.bin/114/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			16440	114/0				"「ボイスコレクション43」
+が解放されました。"	"已解锁
+「语音收藏43」。"	1
+app/PCSG00424/media/lock_.bin/115/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			16584	115/0				"「ボイスコレクション44」
+が解放されました。"	"已解锁
+「语音收藏44」。"	1
+app/PCSG00424/media/lock_.bin/116/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			16728	116/0				"「ボイスコレクション45」
+が解放されました。"	"已解锁
+「语音收藏45」。"	1
+app/PCSG00424/media/lock_.bin/117/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			16872	117/0				"「ボイスコレクション46」
+が解放されました。"	"已解锁
+「语音收藏46」。"	1
+app/PCSG00424/media/lock_.bin/118/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			17016	118/0				"「ボイスコレクション47」
+が解放されました。"	"已解锁
+「语音收藏47」。"	1
+app/PCSG00424/media/lock_.bin/119/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			17160	119/0				"「ボイスコレクション48」
+が解放されました。"	"已解锁
+「语音收藏48」。"	1
+app/PCSG00424/media/lock_.bin/120/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			17304	120/0				"「ボイスコレクション49」
+が解放されました。"	"已解锁
+「语音收藏49」。"	1
+app/PCSG00424/media/lock_.bin/121/0	media_table	PCSG00424		app/PCSG00424/media/lock_.bin	lock_.bin			17448	121/0				"「ボイスコレクション59」
+が解放されました。"	"已解锁
+「语音收藏59」。"	1
+app/PCSG00424/media/stage_base_.bin/0/0	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			32	0/0				音ノ木坂学院・講堂	音乃木坂学院·礼堂	1
+app/PCSG00424/media/stage_base_.bin/0/1	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			144	0/1				音ノ木坂学院・講堂	音乃木坂学院·礼堂	1
+app/PCSG00424/media/stage_base_.bin/0/2	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			208	0/2				音ノ木坂学院・講堂	音乃木坂学院·礼堂	1
+app/PCSG00424/media/stage_base_.bin/0/3	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			272	0/3				音ノ木坂学院・講堂	音乃木坂学院·礼堂	1
+app/PCSG00424/media/stage_base_.bin/0/4	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			376	0/4				講堂ギミックカスタム1	礼堂舞台机关自定义1	1
+app/PCSG00424/media/stage_base_.bin/0/5	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			440	0/5				講堂ギミックカスタム1	礼堂舞台机关自定义1	1
+app/PCSG00424/media/stage_base_.bin/0/6	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			504	0/6				"講堂
+ギミックカスタム1"	"礼堂
+舞台机关自定义1"	1
+app/PCSG00424/media/stage_base_.bin/0/7	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			608	0/7				講堂ギミックカスタム2	礼堂舞台机关自定义2	1
+app/PCSG00424/media/stage_base_.bin/0/8	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			672	0/8				講堂ギミックカスタム2	礼堂舞台机关自定义2	1
+app/PCSG00424/media/stage_base_.bin/0/9	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			736	0/9				"講堂
+ギミックカスタム2"	"礼堂
+舞台机关自定义2"	1
+app/PCSG00424/media/stage_base_.bin/0/10	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			840	0/10				講堂ギミックカスタム3	礼堂舞台机关自定义3	1
+app/PCSG00424/media/stage_base_.bin/0/11	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			904	0/11				講堂ギミックカスタム3	礼堂舞台机关自定义3	1
+app/PCSG00424/media/stage_base_.bin/0/12	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			968	0/12				"講堂
+ギミックカスタム3"	"礼堂
+舞台机关自定义3"	1
+app/PCSG00424/media/stage_base_.bin/0/13	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			1072	0/13				講堂ギミックカスタム4	礼堂舞台机关自定义4	1
+app/PCSG00424/media/stage_base_.bin/0/14	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			1136	0/14				講堂ギミックカスタム4	礼堂舞台机关自定义4	1
+app/PCSG00424/media/stage_base_.bin/0/15	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			1200	0/15				"講堂
+ギミックカスタム4"	"礼堂
+舞台机关自定义4"	1
+app/PCSG00424/media/stage_base_.bin/0/16	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			1304	0/16				講堂ギミックカスタム5	礼堂舞台机关自定义5	1
+app/PCSG00424/media/stage_base_.bin/0/17	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			1368	0/17				講堂ギミックカスタム5	礼堂舞台机关自定义5	1
+app/PCSG00424/media/stage_base_.bin/0/18	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			1432	0/18				"講堂
+ギミックカスタム5"	"礼堂
+舞台机关自定义5"	1
+app/PCSG00424/media/stage_base_.bin/1/0	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			3608	1/0				シティーホール	城市大厅	1
+app/PCSG00424/media/stage_base_.bin/1/1	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			3720	1/1				スターラビリンス	星辰迷宫	1
+app/PCSG00424/media/stage_base_.bin/1/2	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			3784	1/2				スターラビリンス	星辰迷宫	1
+app/PCSG00424/media/stage_base_.bin/1/3	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			3848	1/3				スターラビリンス	星辰迷宫	1
+app/PCSG00424/media/stage_base_.bin/1/4	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			3952	1/4				ふわふわスカイ	轻飘飘天空	1
+app/PCSG00424/media/stage_base_.bin/1/5	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4016	1/5				ふわふわスカイ	轻飘飘天空	1
+app/PCSG00424/media/stage_base_.bin/1/6	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4080	1/6				ふわふわスカイ	轻飘飘天空	1
+app/PCSG00424/media/stage_base_.bin/1/7	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4184	1/7				ハイスクール！	高中校园！	1
+app/PCSG00424/media/stage_base_.bin/1/8	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4248	1/8				ハイスクール！	高中校园！	1
+app/PCSG00424/media/stage_base_.bin/1/9	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4312	1/9				ハイスクール！	高中校园！	1
+app/PCSG00424/media/stage_base_.bin/1/10	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4416	1/10				シティーホールカスタム1	城市大厅自定义1	1
+app/PCSG00424/media/stage_base_.bin/1/11	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4480	1/11				シティーホールカスタム1	城市大厅自定义1	1
+app/PCSG00424/media/stage_base_.bin/1/12	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4544	1/12				"シティーホール
+カスタム1"	"城市大厅
+自定义1"	1
+app/PCSG00424/media/stage_base_.bin/1/13	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4648	1/13				シティーホールカスタム2	城市大厅自定义2	1
+app/PCSG00424/media/stage_base_.bin/1/14	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4712	1/14				シティーホールカスタム2	城市大厅自定义2	1
+app/PCSG00424/media/stage_base_.bin/1/15	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4776	1/15				"シティーホール
+カスタム2"	"城市大厅
+自定义2"	1
+app/PCSG00424/media/stage_base_.bin/1/16	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4880	1/16				シティーホールカスタム3	城市大厅自定义3	1
+app/PCSG00424/media/stage_base_.bin/1/17	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			4944	1/17				シティーホールカスタム3	城市大厅自定义3	1
+app/PCSG00424/media/stage_base_.bin/1/18	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5008	1/18				"シティーホール
+カスタム3"	"城市大厅
+自定义3"	1
+app/PCSG00424/media/stage_base_.bin/1/19	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5112	1/19				シティーホールカスタム4	城市大厅自定义4	1
+app/PCSG00424/media/stage_base_.bin/1/20	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5176	1/20				シティーホールカスタム4	城市大厅自定义4	1
+app/PCSG00424/media/stage_base_.bin/1/21	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5240	1/21				"シティーホール
+カスタム4"	"城市大厅
+自定义4"	1
+app/PCSG00424/media/stage_base_.bin/1/22	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5344	1/22				シティーホールカスタム5	城市大厅自定义5	1
+app/PCSG00424/media/stage_base_.bin/1/23	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5408	1/23				シティーホールカスタム5	城市大厅自定义5	1
+app/PCSG00424/media/stage_base_.bin/1/24	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5472	1/24				"シティーホール
+カスタム5"	"城市大厅
+自定义5"	1
+app/PCSG00424/media/stage_base_.bin/1/25	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5576	1/25				シティーホールカスタム6	城市大厅自定义6	1
+app/PCSG00424/media/stage_base_.bin/1/26	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5640	1/26				シティーホールカスタム6	城市大厅自定义6	1
+app/PCSG00424/media/stage_base_.bin/1/27	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5704	1/27				"シティーホール
+カスタム6"	"城市大厅
+自定义6"	1
+app/PCSG00424/media/stage_base_.bin/1/28	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5808	1/28				シティーホールカスタム7	城市大厅自定义7	1
+app/PCSG00424/media/stage_base_.bin/1/29	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5872	1/29				シティーホールカスタム7	城市大厅自定义7	1
+app/PCSG00424/media/stage_base_.bin/1/30	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			5936	1/30				"シティーホール
+カスタム7"	"城市大厅
+自定义7"	1
+app/PCSG00424/media/stage_base_.bin/1/31	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			6040	1/31				シティーホールカスタム8	城市大厅自定义8	1
+app/PCSG00424/media/stage_base_.bin/1/32	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			6104	1/32				シティーホールカスタム8	城市大厅自定义8	1
+app/PCSG00424/media/stage_base_.bin/1/33	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			6168	1/33				"シティーホール
+カスタム8"	"城市大厅
+自定义8"	1
+app/PCSG00424/media/stage_base_.bin/1/34	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			6272	1/34				シティーホールカスタム9	城市大厅自定义9	1
+app/PCSG00424/media/stage_base_.bin/1/35	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			6336	1/35				シティーホールカスタム9	城市大厅自定义9	1
+app/PCSG00424/media/stage_base_.bin/1/36	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			6400	1/36				"シティーホール
+カスタム9"	"城市大厅
+自定义9"	1
+app/PCSG00424/media/stage_base_.bin/1/37	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			6504	1/37				シティーホールカスタム10	城市大厅自定义10	1
+app/PCSG00424/media/stage_base_.bin/1/38	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			6568	1/38				シティーホールカスタム10	城市大厅自定义10	1
+app/PCSG00424/media/stage_base_.bin/1/39	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			6632	1/39				"シティーホール
+カスタム10"	"城市大厅
+自定义10"	1
+app/PCSG00424/media/stage_base_.bin/2/0	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			7184	2/0				リゾート	度假村	1
+app/PCSG00424/media/stage_base_.bin/2/1	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			7296	2/1				トロピカル	热带风情	1
+app/PCSG00424/media/stage_base_.bin/2/2	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			7360	2/2				トロピカル	热带风情	1
+app/PCSG00424/media/stage_base_.bin/2/3	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			7424	2/3				トロピカル	热带风情	1
+app/PCSG00424/media/stage_base_.bin/2/4	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			7528	2/4				イントゥザブルー	潜入蔚蓝	1
+app/PCSG00424/media/stage_base_.bin/2/5	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			7592	2/5				イントゥザブルー	潜入蔚蓝	1
+app/PCSG00424/media/stage_base_.bin/2/6	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			7656	2/6				イントゥザブルー	潜入蔚蓝	1
+app/PCSG00424/media/stage_base_.bin/2/7	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			7760	2/7				カラフルメロディ	彩色旋律	1
+app/PCSG00424/media/stage_base_.bin/2/8	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			7824	2/8				カラフルメロディ	彩色旋律	1
+app/PCSG00424/media/stage_base_.bin/2/9	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			7888	2/9				カラフルメロディ	彩色旋律	1
+app/PCSG00424/media/stage_base_.bin/2/10	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			7992	2/10				リゾートカスタム1	度假村自定义1	1
+app/PCSG00424/media/stage_base_.bin/2/11	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8056	2/11				リゾートカスタム1	度假村自定义1	1
+app/PCSG00424/media/stage_base_.bin/2/12	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8120	2/12				リゾートカスタム1	度假村自定义1	1
+app/PCSG00424/media/stage_base_.bin/2/13	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8224	2/13				リゾートカスタム2	度假村自定义2	1
+app/PCSG00424/media/stage_base_.bin/2/14	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8288	2/14				リゾートカスタム2	度假村自定义2	1
+app/PCSG00424/media/stage_base_.bin/2/15	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8352	2/15				リゾートカスタム2	度假村自定义2	1
+app/PCSG00424/media/stage_base_.bin/2/16	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8456	2/16				リゾートカスタム3	度假村自定义3	1
+app/PCSG00424/media/stage_base_.bin/2/17	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8520	2/17				リゾートカスタム3	度假村自定义3	1
+app/PCSG00424/media/stage_base_.bin/2/18	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8584	2/18				リゾートカスタム3	度假村自定义3	1
+app/PCSG00424/media/stage_base_.bin/2/19	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8688	2/19				リゾートカスタム4	度假村自定义4	1
+app/PCSG00424/media/stage_base_.bin/2/20	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8752	2/20				リゾートカスタム4	度假村自定义4	1
+app/PCSG00424/media/stage_base_.bin/2/21	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8816	2/21				リゾートカスタム4	度假村自定义4	1
+app/PCSG00424/media/stage_base_.bin/2/22	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8920	2/22				リゾートカスタム5	度假村自定义5	1
+app/PCSG00424/media/stage_base_.bin/2/23	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			8984	2/23				リゾートカスタム5	度假村自定义5	1
+app/PCSG00424/media/stage_base_.bin/2/24	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9048	2/24				リゾートカスタム5	度假村自定义5	1
+app/PCSG00424/media/stage_base_.bin/2/25	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9152	2/25				リゾートカスタム6	度假村自定义6	1
+app/PCSG00424/media/stage_base_.bin/2/26	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9216	2/26				リゾートカスタム6	度假村自定义6	1
+app/PCSG00424/media/stage_base_.bin/2/27	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9280	2/27				リゾートカスタム6	度假村自定义6	1
+app/PCSG00424/media/stage_base_.bin/2/28	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9384	2/28				リゾートカスタム7	度假村自定义7	1
+app/PCSG00424/media/stage_base_.bin/2/29	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9448	2/29				リゾートカスタム7	度假村自定义7	1
+app/PCSG00424/media/stage_base_.bin/2/30	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9512	2/30				リゾートカスタム7	度假村自定义7	1
+app/PCSG00424/media/stage_base_.bin/2/31	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9616	2/31				リゾートカスタム8	度假村自定义8	1
+app/PCSG00424/media/stage_base_.bin/2/32	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9680	2/32				リゾートカスタム8	度假村自定义8	1
+app/PCSG00424/media/stage_base_.bin/2/33	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9744	2/33				リゾートカスタム8	度假村自定义8	1
+app/PCSG00424/media/stage_base_.bin/2/34	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9848	2/34				リゾートカスタム9	度假村自定义9	1
+app/PCSG00424/media/stage_base_.bin/2/35	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9912	2/35				リゾートカスタム9	度假村自定义9	1
+app/PCSG00424/media/stage_base_.bin/2/36	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			9976	2/36				リゾートカスタム9	度假村自定义9	1
+app/PCSG00424/media/stage_base_.bin/2/37	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			10080	2/37				リゾートカスタム10	度假村自定义10	1
+app/PCSG00424/media/stage_base_.bin/2/38	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			10144	2/38				リゾートカスタム10	度假村自定义10	1
+app/PCSG00424/media/stage_base_.bin/2/39	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			10208	2/39				リゾートカスタム10	度假村自定义10	1
+app/PCSG00424/media/stage_base_.bin/3/0	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			10760	3/0				アンコール！	安可！	1
+app/PCSG00424/media/stage_base_.bin/3/1	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			10872	3/1				アンコール！	安可！	1
+app/PCSG00424/media/stage_base_.bin/3/2	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			10936	3/2				アンコール！	安可！	1
+app/PCSG00424/media/stage_base_.bin/3/3	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11000	3/3				アンコール！	安可！	1
+app/PCSG00424/media/stage_base_.bin/3/4	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11104	3/4				アンコール！ギミックカスタム1	安可！舞台机关自定义1	1
+app/PCSG00424/media/stage_base_.bin/3/5	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11168	3/5				アンコール！ギミックカスタム1	安可！舞台机关自定义1	1
+app/PCSG00424/media/stage_base_.bin/3/6	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11232	3/6				"アンコール！
+ギミックカスタム1"	"安可！
+舞台机关自定义1"	1
+app/PCSG00424/media/stage_base_.bin/3/7	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11336	3/7				アンコール！ギミックカスタム2	安可！舞台机关自定义2	1
+app/PCSG00424/media/stage_base_.bin/3/8	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11400	3/8				アンコール！ギミックカスタム2	安可！舞台机关自定义2	1
+app/PCSG00424/media/stage_base_.bin/3/9	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11464	3/9				"アンコール！
+ギミックカスタム2"	"安可！
+舞台机关自定义2"	1
+app/PCSG00424/media/stage_base_.bin/3/10	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11568	3/10				アンコール！ギミックカスタム3	安可！舞台机关自定义3	1
+app/PCSG00424/media/stage_base_.bin/3/11	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11632	3/11				アンコール！ギミックカスタム3	安可！舞台机关自定义3	1
+app/PCSG00424/media/stage_base_.bin/3/12	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11696	3/12				"アンコール！
+ギミックカスタム3"	"安可！
+舞台机关自定义3"	1
+app/PCSG00424/media/stage_base_.bin/3/13	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11800	3/13				アンコール！ギミックカスタム4	安可！舞台机关自定义4	1
+app/PCSG00424/media/stage_base_.bin/3/14	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11864	3/14				アンコール！ギミックカスタム4	安可！舞台机关自定义4	1
+app/PCSG00424/media/stage_base_.bin/3/15	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			11928	3/15				"アンコール！
+ギミックカスタム4"	"安可！
+舞台机关自定义4"	1
+app/PCSG00424/media/stage_base_.bin/3/16	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			12032	3/16				アンコール！ギミックカスタム5	安可！舞台机关自定义5	1
+app/PCSG00424/media/stage_base_.bin/3/17	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			12096	3/17				アンコール！ギミックカスタム5	安可！舞台机关自定义5	1
+app/PCSG00424/media/stage_base_.bin/3/18	media_table	PCSG00424		app/PCSG00424/media/stage_base_.bin	stage_base_.bin			12160	3/18				"アンコール！
+ギミックカスタム5"	"安可！
+舞台机关自定义5"	1
+app/PCSG00424/media/stage_part_.bin/0/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			40	0/0				音ノ木坂学院講堂トップ	音乃木坂学院礼堂顶部	1
+app/PCSG00424/media/stage_part_.bin/1/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			136	1/0				音ノ木坂学院講堂フロア	音乃木坂学院礼堂地板	1
+app/PCSG00424/media/stage_part_.bin/2/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			232	2/0				音ノ木坂学院講堂サイド	音乃木坂学院礼堂侧面	1
+app/PCSG00424/media/stage_part_.bin/3/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			328	3/0				音ノ木坂学院講堂バック	音乃木坂学院礼堂背景	1
+app/PCSG00424/media/stage_part_.bin/4/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			424	4/0				スターラビリンストップ	星辰迷宫顶部	1
+app/PCSG00424/media/stage_part_.bin/5/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			520	5/0				スターラビリンスフロア	星辰迷宫地板	1
+app/PCSG00424/media/stage_part_.bin/6/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			616	6/0				スターラビリンスサイド	星辰迷宫侧面	1
+app/PCSG00424/media/stage_part_.bin/7/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			712	7/0				スターラビリンスバック	星辰迷宫背景	1
+app/PCSG00424/media/stage_part_.bin/8/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			808	8/0				リゾートトップ	度假村顶部	1
+app/PCSG00424/media/stage_part_.bin/9/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			904	9/0				リゾートフロア	度假村地板	1
+app/PCSG00424/media/stage_part_.bin/10/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			1000	10/0				リゾートサイド	度假村侧面	1
+app/PCSG00424/media/stage_part_.bin/11/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			1096	11/0				リゾートバック	度假村背景	1
+app/PCSG00424/media/stage_part_.bin/12/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			1192	12/0				ふわふわスカイトップ	轻飘飘天空顶部	1
+app/PCSG00424/media/stage_part_.bin/13/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			1288	13/0				ふわふわスカイフロア	轻飘飘天空地板	1
+app/PCSG00424/media/stage_part_.bin/14/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			1384	14/0				ふわふわスカイサイド	轻飘飘天空侧面	1
+app/PCSG00424/media/stage_part_.bin/15/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			1480	15/0				ふわふわスカイバック	轻飘飘天空背景	1
+app/PCSG00424/media/stage_part_.bin/16/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			1576	16/0				ハイスクール！トップ	高中校园！顶部	1
+app/PCSG00424/media/stage_part_.bin/17/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			1672	17/0				ハイスクール！フロア	高中校园！地板	1
+app/PCSG00424/media/stage_part_.bin/18/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			1768	18/0				ハイスクール！サイド	高中校园！侧面	1
+app/PCSG00424/media/stage_part_.bin/19/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			1864	19/0				ハイスクール！バック	高中校园！背景	1
+app/PCSG00424/media/stage_part_.bin/20/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			1960	20/0				カラフルメロディトップ	彩色旋律顶部	1
+app/PCSG00424/media/stage_part_.bin/21/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			2056	21/0				カラフルメロディフロア	彩色旋律地板	1
+app/PCSG00424/media/stage_part_.bin/22/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			2152	22/0				カラフルメロディサイド	彩色旋律侧面	1
+app/PCSG00424/media/stage_part_.bin/23/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			2248	23/0				カラフルメロディバック	彩色旋律背景	1
+app/PCSG00424/media/stage_part_.bin/24/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			2344	24/0				イントゥザブルートップ	潜入蔚蓝顶部	1
+app/PCSG00424/media/stage_part_.bin/25/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			2440	25/0				イントゥザブルーフロア	潜入蔚蓝地板	1
+app/PCSG00424/media/stage_part_.bin/26/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			2536	26/0				イントゥザブルーサイド	潜入蔚蓝侧面	1
+app/PCSG00424/media/stage_part_.bin/27/0	media_table	PCSG00424		app/PCSG00424/media/stage_part_.bin	stage_part_.bin			2632	27/0				イントゥザブルーバック	潜入蔚蓝背景	1
+app/PCSG00424/media/tune_.bin/0/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			88	0/0				No brand girls	No brand girls	1
+app/PCSG00424/media/tune_.bin/0/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			152	0/1				No brand girls	No brand girls	1
+app/PCSG00424/media/tune_.bin/0/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			216	0/2				No brand girls	No brand girls	1
+app/PCSG00424/media/tune_.bin/1/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			360	1/0				START:DASH!!	START:DASH!!	1
+app/PCSG00424/media/tune_.bin/1/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			424	1/1				START:DASH!!	START:DASH!!	1
+app/PCSG00424/media/tune_.bin/1/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			488	1/2				START:DASH!!	START:DASH!!	1
+app/PCSG00424/media/tune_.bin/2/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			632	2/0				僕らは今のなかで	我们活在当下	1
+app/PCSG00424/media/tune_.bin/2/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			696	2/1				僕らは今のなかで	我们活在当下	1
+app/PCSG00424/media/tune_.bin/2/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			760	2/2				僕らは今のなかで	我们活在当下	1
+app/PCSG00424/media/tune_.bin/3/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			904	3/0				Wonderful Rush	Wonderful Rush	1
+app/PCSG00424/media/tune_.bin/3/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			968	3/1				Wonderful Rush	Wonderful Rush	1
+app/PCSG00424/media/tune_.bin/3/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			1032	3/2				Wonderful Rush	Wonderful Rush	1
+app/PCSG00424/media/tune_.bin/4/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			1176	4/0				Music S.T.A.R.T!!	Music S.T.A.R.T!!	1
+app/PCSG00424/media/tune_.bin/4/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			1240	4/1				Music S.T.A.R.T!!	Music S.T.A.R.T!!	1
+app/PCSG00424/media/tune_.bin/4/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			1304	4/2				Music S.T.A.R.T!!	Music S.T.A.R.T!!	1
+app/PCSG00424/media/tune_.bin/5/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			1448	5/0				Shangri-La Shower	Shangri-La Shower	1
+app/PCSG00424/media/tune_.bin/5/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			1512	5/1				Shangri-La Shower	Shangri-La Shower	1
+app/PCSG00424/media/tune_.bin/5/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			1576	5/2				Shangri-La Shower	Shangri-La Shower	1
+app/PCSG00424/media/tune_.bin/6/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			1720	6/0				Pure girls project	Pure girls project	1
+app/PCSG00424/media/tune_.bin/6/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			1784	6/1				Pure girls project	Pure girls project	1
+app/PCSG00424/media/tune_.bin/6/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			1848	6/2				Pure girls project	Pure girls project	1
+app/PCSG00424/media/tune_.bin/7/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			1992	7/0				Cutie Panther	Cutie Panther	1
+app/PCSG00424/media/tune_.bin/7/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			2056	7/1				Cutie Panther	Cutie Panther	1
+app/PCSG00424/media/tune_.bin/7/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			2120	7/2				Cutie Panther	Cutie Panther	1
+app/PCSG00424/media/tune_.bin/8/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			2264	8/0				微熱からMystery	从微热开始的Mystery	1
+app/PCSG00424/media/tune_.bin/8/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			2328	8/1				微熱からMystery	从微热开始的Mystery	1
+app/PCSG00424/media/tune_.bin/8/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			2392	8/2				微熱からMystery	从微热开始的Mystery	1
+app/PCSG00424/media/tune_.bin/9/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			2536	9/0				愛は太陽じゃない？	爱不就是太阳吗？	1
+app/PCSG00424/media/tune_.bin/9/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			2600	9/1				愛は太陽じゃない？	爱不就是太阳吗？	1
+app/PCSG00424/media/tune_.bin/9/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			2664	9/2				愛は太陽じゃない？	爱不就是太阳吗？	1
+app/PCSG00424/media/tune_.bin/10/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			2808	10/0				スピカテリブル	Spica Terrible	1
+app/PCSG00424/media/tune_.bin/10/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			2872	10/1				スピカテリブル	Spica Terrible	1
+app/PCSG00424/media/tune_.bin/10/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			2936	10/2				スピカテリブル	Spica Terrible	1
+app/PCSG00424/media/tune_.bin/11/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			3080	11/0				孤独なHeaven	孤独的Heaven	1
+app/PCSG00424/media/tune_.bin/11/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			3144	11/1				孤独なHeaven	孤独的Heaven	1
+app/PCSG00424/media/tune_.bin/11/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			3208	11/2				孤独なHeaven	孤独的Heaven	1
+app/PCSG00424/media/tune_.bin/12/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			3352	12/0				ありふれた悲しみの果て	平凡悲伤的尽头	1
+app/PCSG00424/media/tune_.bin/12/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			3416	12/1				ありふれた悲しみの果て	平凡悲伤的尽头	1
+app/PCSG00424/media/tune_.bin/12/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			3480	12/2				ありふれた悲しみの果て	平凡悲伤的尽头	1
+app/PCSG00424/media/tune_.bin/13/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			3624	13/0				Daring!!	Daring!!	1
+app/PCSG00424/media/tune_.bin/13/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			3688	13/1				Daring!!	Daring!!	1
+app/PCSG00424/media/tune_.bin/13/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			3752	13/2				Daring!!	Daring!!	1
+app/PCSG00424/media/tune_.bin/14/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			3896	14/0				まほうつかいはじめました！	开始当魔法师了！	1
+app/PCSG00424/media/tune_.bin/14/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			3960	14/1				まほうつかいはじめました！	开始当魔法师了！	1
+app/PCSG00424/media/tune_.bin/14/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			4024	14/2				まほうつかいはじめました！	开始当魔法师了！	1
+app/PCSG00424/media/tune_.bin/15/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			4168	15/0				私たちは未来の花	我们是未来的花朵	1
+app/PCSG00424/media/tune_.bin/15/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			4232	15/1				私たちは未来の花	我们是未来的花朵	1
+app/PCSG00424/media/tune_.bin/15/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			4296	15/2				私たちは未来の花	我们是未来的花朵	1
+app/PCSG00424/media/tune_.bin/16/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			4440	16/0				純愛レンズ	纯爱镜头	1
+app/PCSG00424/media/tune_.bin/16/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			4504	16/1				純愛レンズ	纯爱镜头	1
+app/PCSG00424/media/tune_.bin/16/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			4568	16/2				純愛レンズ	纯爱镜头	1
+app/PCSG00424/media/tune_.bin/17/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			4712	17/0				恋のシグナルRin rin rin!	恋爱的信号Rin rin rin!	1
+app/PCSG00424/media/tune_.bin/17/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			4776	17/1				恋のシグナルRin rin rin!	恋爱的信号Rin rin rin!	1
+app/PCSG00424/media/tune_.bin/17/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			4840	17/2				恋のシグナルRin rin rin!	恋爱的信号Rin rin rin!	1
+app/PCSG00424/media/tune_.bin/18/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			4984	18/0				No brand girls（GRP-Explosion Mix）	No brand girls（GRP-Explosion Mix）	1
+app/PCSG00424/media/tune_.bin/18/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			5048	18/1				No brand girls(MixVer)	No brand girls(MixVer)	1
+app/PCSG00424/media/tune_.bin/18/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			5112	18/2				"No brand girls
+（GRP-Explosion Mix）"	"No brand girls
+（GRP-Explosion Mix）"	1
+app/PCSG00424/media/tune_.bin/19/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			5256	19/0				START:DASH!!（Bitter-Sweet Mix）	START:DASH!!（Bitter-Sweet Mix）	1
+app/PCSG00424/media/tune_.bin/19/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			5320	19/1				START:DASH!!(MixVer)	START:DASH!!(MixVer)	1
+app/PCSG00424/media/tune_.bin/19/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			5384	19/2				"START:DASH!!
+（Bitter-Sweet Mix）"	"START:DASH!!
+（Bitter-Sweet Mix）"	1
+app/PCSG00424/media/tune_.bin/20/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			5528	20/0				僕らは今のなかで （LittleMore-Rock Mix）	我们活在当下 （LittleMore-Rock Mix）	1
+app/PCSG00424/media/tune_.bin/20/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			5592	20/1				僕らは今のなかで(MixVer)	我们活在当下(MixVer)	1
+app/PCSG00424/media/tune_.bin/20/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			5656	20/2				"僕らは今のなかで 
+（LittleMore-Rock Mix）"	"我们活在当下 
+（LittleMore-Rock Mix）"	1
+app/PCSG00424/media/tune_.bin/21/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			5800	21/0				Wonderful Rush（Heavy-Rush Mix）	Wonderful Rush（Heavy-Rush Mix）	1
+app/PCSG00424/media/tune_.bin/21/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			5864	21/1				Wonderful Rush(MixVer)	Wonderful Rush(MixVer)	1
+app/PCSG00424/media/tune_.bin/21/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			5928	21/2				"Wonderful Rush
+（Heavy-Rush Mix）"	"Wonderful Rush
+（Heavy-Rush Mix）"	1
+app/PCSG00424/media/tune_.bin/22/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			6072	22/0				Music S.T.A.R.T!!（SKA-Feel Mix）	Music S.T.A.R.T!!（SKA-Feel Mix）	1
+app/PCSG00424/media/tune_.bin/22/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			6136	22/1				Music S.T.A.R.T!!(MixVer)	Music S.T.A.R.T!!(MixVer)	1
+app/PCSG00424/media/tune_.bin/22/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			6200	22/2				"Music S.T.A.R.T!!
+（SKA-Feel Mix）"	"Music S.T.A.R.T!!
+（SKA-Feel Mix）"	1
+app/PCSG00424/media/tune_.bin/23/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			6344	23/0				Pure girls project（Super-Mondo Mix）	Pure girls project（Super-Mondo Mix）	1
+app/PCSG00424/media/tune_.bin/23/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			6408	23/1				Pure girls project(MixVer)	Pure girls project(MixVer)	1
+app/PCSG00424/media/tune_.bin/23/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			6472	23/2				"Pure girls project
+（Super-Mondo Mix）"	"Pure girls project
+（Super-Mondo Mix）"	1
+app/PCSG00424/media/tune_.bin/24/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			6616	24/0				Cutie Panther（Metal-Panther Mix）	Cutie Panther（Metal-Panther Mix）	1
+app/PCSG00424/media/tune_.bin/24/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			6680	24/1				Cutie Panther(MixVer)	Cutie Panther(MixVer)	1
+app/PCSG00424/media/tune_.bin/24/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			6744	24/2				"Cutie Panther
+（Metal-Panther Mix）"	"Cutie Panther
+（Metal-Panther Mix）"	1
+app/PCSG00424/media/tune_.bin/25/0	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			6888	25/0				微熱からMystery（TeKe-TeKe ELEKI Mix）	从微热开始的Mystery（TeKe-TeKe ELEKI Mix）	1
+app/PCSG00424/media/tune_.bin/25/1	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			6952	25/1				微熱からMystery(MixVer)	从微热开始的Mystery(MixVer)	1
+app/PCSG00424/media/tune_.bin/25/2	media_table	PCSG00424		app/PCSG00424/media/tune_.bin	tune_.bin			7016	25/2				"微熱からMystery
+（TeKe-TeKe ELEKI Mix）"	"从微热开始的Mystery
+（TeKe-TeKe ELEKI Mix）"	1
