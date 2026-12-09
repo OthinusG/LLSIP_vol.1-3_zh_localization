@@ -5,7 +5,7 @@
 ## 工程事实（有证据）
 
 - 作品：PSV《ラブライブ！ School idol paradise》Vol.1 Printemps (PCSG00422)、Vol.2 BiBi (PCSG00423)、Vol.3 lily white (PCSG00424)。卷映射证据来自 `app/*/sce_sys/param.sfo` 的 `TITLE`/`STITLE`。
-- 版本：Vol.1 01.01 / Vol.2 01.01 / Vol.3 01.02；三卷 APP_VER 均 01.04（Vol.3 的 PSF 仅记录主版本）。奖杯组：NPWR06977_00 / NPWR06978_00 / NPWR06979_00。
+- 版本：Vol.1 01.01 / Vol.2 01.01 / Vol.3 01.02；三卷 APP_VER 均为 01.04。奖杯组：NPWR06977_00 / NPWR06978_00 / NPWR06979_00。
 - 基线语料：`all_text_ja_zh.json`，27,463,742 字节，`version = 1`，59,747 条，326 个来源路径，103 个来源文件 SHA-256。文件基线哈希 `2df1117884c849d15c7c86517f913736043ce9fa44054a2c0bf414144c68d879`。
 - 源数据不变量：`source_sha256 = 040bb06d726a25c4739416181ae9eab4884410710d315ae344ca539ffd4f4695`（见 `analysis/source_digest.txt`）。该摘要覆盖 `id/kind/source/ja`，翻译写入 `zh` 后必须保持不变。
 - JSON 可用 `json.dumps(ensure_ascii=False, indent=2)` + 末尾换行字节级复现；`apply_tsv.py` 依赖此格式。
@@ -43,3 +43,4 @@
 ## 更新日志
 
 - 2026-12-09：初始化工程；固化语料基线、源摘要、工具链、试点场景与 Git 基线。
+- 2026-12-09：工具链冒烟测试通过（临时副本上 export→apply→validate，回填 6 个 zh 字段，源摘要不变，`--strict` 0 error）。

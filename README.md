@@ -14,7 +14,7 @@ PSV《Love Live! School Idol Paradise》三部曲的文本汉化工程。仓库�
 | --- | --- | --- | --- | --- |
 | Vol.1 Printemps | PCSG00422 | ラブライブ！ School idol paradise Vol.1 Printemps | 01.01（APP_VER 01.04） | NPWR06977_00 |
 | Vol.2 BiBi | PCSG00423 | ラブライブ！ School idol paradise Vol.2 BiBi | 01.01（APP_VER 01.04） | NPWR06978_00 |
-| Vol.3 lily white | PCSG00424 | ラブライブ！ School idol paradise Vol.3 lily white | 01.02 | NPWR06979_00 |
+| Vol.3 lily white | PCSG00424 | ラブライブ！ School idol paradise Vol.3 lily white | 01.02（APP_VER 01.04） | NPWR06979_00 |
 
 卷对应关系取自语料内 `app/*/sce_sys/param.sfo` 的 `TITLE`/`STITLE` 条目。
 
