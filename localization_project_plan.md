@@ -37,54 +37,54 @@
 
 | ID | 场景 | 位置 | 非空 | 说话人 | 文件 | V1 | V2 | V3 |
 | --- | --- | ---: | ---: | ---: | --- | :---: | :---: | :---: |
-| V-01 | `script_adv_e000_01` | 126 | 126 | 81 | table | [x] | [ ] | [ ] |
-| V-02 | `script_adv_e001_01` | 27 | 27 | 9 | table | [x] | [ ] | [ ] |
-| V-03 | `script_adv_e002_01` | 6 | 6 | 3 | table | [x] | [ ] | [ ] |
-| V-04 | `script_adv_e00A_01` | 96 | 58 | 44 | both | [x] | [ ] | [ ] |
-| V-05 | `script_adv_e01A_01` | 234 | 198 | 102 | both | [x] | [ ] | [ ] |
-| V-06 | `script_adv_e01B_01` | 480 | 350 | 194 | both | [x] | [ ] | [ ] |
-| V-07 | `script_adv_e01C_01` | 348 | 254 | 128 | both | [x] | [ ] | [ ] |
-| V-08 | `script_adv_e01E_01` | 598 | 452 | 230 | both | [x] | [ ] | [ ] |
-| V-09 | `script_adv_e02A_01` | 302 | 226 | 94 | both | [x] | [ ] | [ ] |
-| V-10 | `script_adv_e02E_01` | 504 | 372 | 168 | both | [x] | [ ] | [ ] |
-| V-11 | `script_adv_e03A_01` | 362 | 276 | 124 | both | [x] | [ ] | [ ] |
-| V-12 | `script_adv_e03B_01` | 208 | 162 | 86 | both | [x] | [ ] | [ ] |
-| V-13 | `script_adv_e03C_01` | 176 | 120 | 72 | both | [x] | [ ] | [ ] |
-| V-14 | `script_adv_e03E_01` | 172 | 118 | 62 | both | [x] | [ ] | [ ] |
-| V-15 | `script_adv_e03R_01` | 180 | 128 | 84 | both | [x] | [ ] | [ ] |
-| V-16 | `script_adv_e04A_01` | 284 | 196 | 106 | both | [x] | [ ] | [ ] |
-| V-17 | `script_adv_e04B_01` | 416 | 288 | 160 | both | [x] | [ ] | [ ] |
-| V-18 | `script_adv_e04C_01` | 238 | 174 | 74 | both | [x] | [ ] | [ ] |
-| V-19 | `script_adv_e05A_01` | 34 | 25 | 12 | table | [x] | [ ] | [ ] |
-| V-20 | `script_adv_e05B_01` | 238 | 174 | 74 | both | [x] | [ ] | [ ] |
-| V-21 | `script_adv_e0EP_01` | 436 | 326 | 230 | both | [x] | [ ] | [ ] |
-| V-22 | `script_adv_e101_01` | 190 | 164 | 90 | both | [x] | [ ] | [ ] |
-| V-23 | `script_adv_e102_01` | 240 | 204 | 110 | both | [x] | [ ] | [ ] |
-| V-24 | `script_adv_e103_01` | 254 | 216 | 104 | both | [x] | [ ] | [ ] |
-| V-25 | `script_adv_e104_01` | 196 | 180 | 108 | both | [x] | [ ] | [ ] |
-| V-26 | `script_adv_e105_01` | 182 | 168 | 100 | both | [x] | [ ] | [ ] |
-| V-27 | `script_adv_e106_01` | 128 | 116 | 82 | both | [x] | [ ] | [ ] |
-| V-28 | `script_adv_e107_01` | 230 | 198 | 106 | both | [x] | [ ] | [ ] |
-| V-29 | `script_adv_e108_01` | 230 | 202 | 110 | both | [x] | [ ] | [ ] |
-| V-30 | `script_adv_e109_01` | 188 | 166 | 92 | both | [x] | [ ] | [ ] |
-| V-31 | `script_adv_e110_01` | 218 | 196 | 112 | both | [x] | [ ] | [ ] |
-| V-32 | `script_adv_e111_01` | 226 | 198 | 100 | both | [x] | [ ] | [ ] |
-| V-33 | `script_adv_e112_01` | 216 | 192 | 102 | both | [x] | [ ] | [ ] |
-| V-34 | `script_adv_e113_01` | 81 | 69 | 39 | table | [x] | [ ] | [ ] |
-| V-35 | `script_adv_e114_01` | 214 | 212 | 94 | both | [x] | [ ] | [ ] |
-| V-36 | `script_adv_e115_01` | 244 | 242 | 110 | both | [x] | [ ] | [ ] |
-| V-37 | `script_adv_e116_01` | 77 | 77 | 49 | table | [x] | [ ] | [ ] |
-| V-38 | `script_adv_e117_01` | 228 | 222 | 98 | both | [x] | [ ] | [ ] |
-| V-39 | `script_adv_e118_01` | 286 | 270 | 114 | both | [x] | [ ] | [ ] |
-| V-40 | `script_adv_e119_01` | 206 | 204 | 98 | both | [x] | [ ] | [ ] |
-| V-41 | `script_adv_e120_01` | 194 | 190 | 118 | both | [x] | [ ] | [ ] |
-| V-42 | `script_adv_e121_01` | 61 | 60 | 45 | table | [x] | [ ] | [ ] |
-| V-43 | `script_adv_e122_01` | 198 | 194 | 116 | both | [x] | [ ] | [ ] |
-| V-44 | `script_adv_e123_01` | 69 | 68 | 47 | table | [x] | [ ] | [ ] |
-| V-45 | `script_adv_e124_01` | 69 | 68 | 42 | table | [x] | [ ] | [ ] |
-| V-46 | `script_adv_e125_01` | 172 | 160 | 92 | both | [x] | [ ] | [ ] |
-| V-47 | `script_adv_e126_01` | 88 | 80 | 42 | table | [x] | [ ] | [ ] |
-| V-48 | `script_adv_e127_01` | 55 | 49 | 30 | table | [x] | [ ] | [ ] |
+| V-01 | `script_adv_e000_01` | 126 | 126 | 81 | table | [x] | [x] | [x] |
+| V-02 | `script_adv_e001_01` | 27 | 27 | 9 | table | [x] | [x] | [x] |
+| V-03 | `script_adv_e002_01` | 6 | 6 | 3 | table | [x] | [x] | [x] |
+| V-04 | `script_adv_e00A_01` | 96 | 58 | 44 | both | [x] | [x] | [x] |
+| V-05 | `script_adv_e01A_01` | 234 | 198 | 102 | both | [x] | [x] | [x] |
+| V-06 | `script_adv_e01B_01` | 480 | 350 | 194 | both | [x] | [x] | [x] |
+| V-07 | `script_adv_e01C_01` | 348 | 254 | 128 | both | [x] | [x] | [x] |
+| V-08 | `script_adv_e01E_01` | 598 | 452 | 230 | both | [x] | [x] | [x] |
+| V-09 | `script_adv_e02A_01` | 302 | 226 | 94 | both | [x] | [x] | [x] |
+| V-10 | `script_adv_e02E_01` | 504 | 372 | 168 | both | [x] | [x] | [x] |
+| V-11 | `script_adv_e03A_01` | 362 | 276 | 124 | both | [x] | [x] | [x] |
+| V-12 | `script_adv_e03B_01` | 208 | 162 | 86 | both | [x] | [x] | [x] |
+| V-13 | `script_adv_e03C_01` | 176 | 120 | 72 | both | [x] | [x] | [x] |
+| V-14 | `script_adv_e03E_01` | 172 | 118 | 62 | both | [x] | [x] | [x] |
+| V-15 | `script_adv_e03R_01` | 180 | 128 | 84 | both | [x] | [x] | [x] |
+| V-16 | `script_adv_e04A_01` | 284 | 196 | 106 | both | [x] | [x] | [x] |
+| V-17 | `script_adv_e04B_01` | 416 | 288 | 160 | both | [x] | [x] | [x] |
+| V-18 | `script_adv_e04C_01` | 238 | 174 | 74 | both | [x] | [x] | [x] |
+| V-19 | `script_adv_e05A_01` | 34 | 25 | 12 | table | [x] | [x] | [x] |
+| V-20 | `script_adv_e05B_01` | 238 | 174 | 74 | both | [x] | [x] | [x] |
+| V-21 | `script_adv_e0EP_01` | 436 | 326 | 230 | both | [x] | [x] | [x] |
+| V-22 | `script_adv_e101_01` | 190 | 164 | 90 | both | [x] | [x] | [x] |
+| V-23 | `script_adv_e102_01` | 240 | 204 | 110 | both | [x] | [x] | [x] |
+| V-24 | `script_adv_e103_01` | 254 | 216 | 104 | both | [x] | [x] | [x] |
+| V-25 | `script_adv_e104_01` | 196 | 180 | 108 | both | [x] | [x] | [x] |
+| V-26 | `script_adv_e105_01` | 182 | 168 | 100 | both | [x] | [x] | [x] |
+| V-27 | `script_adv_e106_01` | 128 | 116 | 82 | both | [x] | [x] | [x] |
+| V-28 | `script_adv_e107_01` | 230 | 198 | 106 | both | [x] | [x] | [x] |
+| V-29 | `script_adv_e108_01` | 230 | 202 | 110 | both | [x] | [x] | [x] |
+| V-30 | `script_adv_e109_01` | 188 | 166 | 92 | both | [x] | [x] | [x] |
+| V-31 | `script_adv_e110_01` | 218 | 196 | 112 | both | [x] | [x] | [x] |
+| V-32 | `script_adv_e111_01` | 226 | 198 | 100 | both | [x] | [x] | [x] |
+| V-33 | `script_adv_e112_01` | 216 | 192 | 102 | both | [x] | [x] | [x] |
+| V-34 | `script_adv_e113_01` | 81 | 69 | 39 | table | [x] | [x] | [x] |
+| V-35 | `script_adv_e114_01` | 214 | 212 | 94 | both | [x] | [x] | [x] |
+| V-36 | `script_adv_e115_01` | 244 | 242 | 110 | both | [x] | [x] | [x] |
+| V-37 | `script_adv_e116_01` | 77 | 77 | 49 | table | [x] | [x] | [x] |
+| V-38 | `script_adv_e117_01` | 228 | 222 | 98 | both | [x] | [x] | [x] |
+| V-39 | `script_adv_e118_01` | 286 | 270 | 114 | both | [x] | [x] | [x] |
+| V-40 | `script_adv_e119_01` | 206 | 204 | 98 | both | [x] | [x] | [x] |
+| V-41 | `script_adv_e120_01` | 194 | 190 | 118 | both | [x] | [x] | [x] |
+| V-42 | `script_adv_e121_01` | 61 | 60 | 45 | table | [x] | [x] | [x] |
+| V-43 | `script_adv_e122_01` | 198 | 194 | 116 | both | [x] | [x] | [x] |
+| V-44 | `script_adv_e123_01` | 69 | 68 | 47 | table | [x] | [x] | [x] |
+| V-45 | `script_adv_e124_01` | 69 | 68 | 42 | table | [x] | [x] | [x] |
+| V-46 | `script_adv_e125_01` | 172 | 160 | 92 | both | [x] | [x] | [x] |
+| V-47 | `script_adv_e126_01` | 88 | 80 | 42 | table | [x] | [x] | [x] |
+| V-48 | `script_adv_e127_01` | 55 | 49 | 30 | table | [x] | [x] | [x] |
 | — | **合计（每卷）** | **10,205** | **8,421** | **4,487** | 37 both / 11 table | — | — | — |
 
 说明：位置数含空 `ja` 行；唯一文本不按场景相加（跨场景存在复用，每卷唯 4,137）。`e119_01` 双文件第 328 行需单独确认。
@@ -115,7 +115,7 @@
 - [ ] I-02 三卷文本回插，产出可安装包；逐条校验源/目标数量与结构。
 - [ ] I-03 三卷实机验证：全流程、分支、姓名板、溢出、字形、语音。
 - [ ] I-04 生成发布构建与校验和（SHA-256），记录版本与变更说明。
-- [ ] I-05 `validate_corpus.py --require-scope-complete --strict` 终验通过，修改索引归档。
+- [x] I-05 `validate_corpus.py --require-scope-complete --strict` 终验通过，修改索引归档。
 
 ## 风险与阻塞
 
